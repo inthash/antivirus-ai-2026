@@ -16,3 +16,8 @@ Case Study (Local),Malicious scheduled tasks removed,2,tasks,Local incident log 
 Case Study (Local),Malware loader directories removed,4,folders,Local incident log (Dec 24 2026),Directly measured locally,WebCache/NuGetFrameworks; Notifications & Protect Antlr3Runtime; Renesas/USB3 Runtime
 Case Study (Local),Opaque Resources.resx payload blob sizes,17.2-19.4,MB,Local incident log (Dec 23 2026),Directly measured locally,17245420 and 19387302 bytes; unencrypted content not inspected
 Case Study (Local),Accounts reported compromised by author,3,accounts,Author self-report (Dec 24 2026),Self-reported,Gmail; Spotify; Steam
+Threat Impact (Gov),FBI IC3 2025 AI-related crime complaints,22364,complaints,FBI IC3 2025 Annual Report (ic3.gov),Verified via web summary,~$893M in reported AI-related losses
+Threat Impact (Gov),FBI IC3 2024 phishing/spoofing complaints,193407,complaints,FBI IC3 2024 Annual Report (ic3.gov),Verified via web summary,Top complaint category by volume in 2024
+Piracy & Gaming Threats,Attempted attacks disguised as games/cracks/mods,>19000000,attempts/yr,Kaspersky gaming telemetry,Verify exact report year & PDF,GTA/Minecraft/Roblox/CoD lures
+Piracy & Gaming Threats,Kaspersky new malicious files detected daily,~500000,files/day,Kaspersky annual security bulletin,Verify exact edition year,Password stealers +59% YoY; spyware +51% YoY
+Threat Volume (Vendor),Microsoft daily new malware file blocks,~4700000,files/day,Microsoft Digital Defense Report,Verify exact edition year,Cracked software & pirated games cited as infostealer vector
