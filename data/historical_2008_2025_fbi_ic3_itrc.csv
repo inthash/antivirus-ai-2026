@@ -1,0 +1,19 @@
+year,fbi_ic3_complaints,fbi_ic3_losses_usd_million,itrc_us_data_compromises,notes
+2008,275284,265.0,449,IC3 Annual Report & ITRC annual count
+2009,336655,559.7,498,IC3 Annual Report & ITRC annual count
+2010,303809,,662,IC3 did not publish total dollar losses in 2010 report
+2011,314246,485.3,419,ITRC reports vary 419-421 across revisions
+2012,289874,525.4,471,IC3 Annual Report & ITRC annual count
+2013,262813,781.8,614,IC3 Annual Report & ITRC annual count
+2014,269422,800.5,783,IC3 Annual Report & ITRC annual count
+2015,288012,1070.0,781,IC3 loss reported as $1.07B
+2016,298728,1330.0,1093,IC3 loss $1.33B; ITRC reports vary 1091-1093 across revisions
+2017,301580,1410.0,1579,IC3 loss $1.41B; ITRC jump includes Equifax era
+2018,351937,2710.0,1244,IC3 loss $2.71B
+2019,467361,3500.0,1473,IC3 loss $3.50B
+2020,791790,4200.0,1108,IC3 loss $4.2B (remote-work surge)
+2021,847376,6900.0,1862,IC3 loss $6.9B
+2022,800944,10290.0,1802,IC3 loss $10.29B ($10.3B rounded)
+2023,880418,12500.0,3205,IC3 loss $12.5B
+2024,859532,16600.0,3158,IC3 loss $16.6B (+33% vs 2023)
+2025,1008597,20880.0,3322,IC3 loss $20.877B (1M+ complaints first time; 2026 full-year pending early 2027)
