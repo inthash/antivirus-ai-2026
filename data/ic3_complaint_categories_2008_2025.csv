@@ -1,0 +1,18 @@
+year,rank_or_type,category,complaints,share_pct,losses_usd_million,source,notes
+2008,by_share,Non-delivery of merchandise/payment,,32.9,,FBI IC3 2008 Annual Report,#1 complaint type in 2008 (275284 total)
+2008,by_share,Auction fraud,,25.5,,FBI IC3 2008 Annual Report,#2 complaint type in 2008
+2008,by_share,Credit/debit card fraud,,9.0,,FBI IC3 2008 Annual Report,#3 complaint type in 2008
+2008,by_share,Confidence fraud,,7.9,,FBI IC3 2008 Annual Report,#4 complaint type in 2008
+2024,by_volume,Phishing / spoofing,193407,22.5,,FBI IC3 2024 Annual Report,#1 by volume (859532 total)
+2024,by_volume,Extortion,86415,10.1,,FBI IC3 2024 Annual Report,#2 by volume
+2024,by_volume,Personal data breach,64882,7.5,1450.0,FBI IC3 2024 Annual Report,#3 by volume; #4 by loss
+2024,by_volume,Non-payment / non-delivery,49572,5.8,785.0,FBI IC3 2024 Annual Report,#4 by volume; #5 by loss
+2024,by_volume,Investment fraud,47919,5.6,6570.0,FBI IC3 2024 Annual Report,#5 by volume; #1 by loss
+2024,by_loss,Business Email Compromise (BEC),,,2770.0,FBI IC3 2024 Annual Report,#2 by loss
+2024,by_loss,Tech support scams,,,1460.0,FBI IC3 2024 Annual Report,#3 by loss
+2025,by_loss,Investment fraud,,,8650.0,FBI IC3 2025 Annual Report,#1 by loss (nearly half of scam losses)
+2025,by_loss,Business Email Compromise (BEC),,,3050.0,FBI IC3 2025 Annual Report,#2 by loss
+2025,by_loss,Tech support scams,,,2130.0,FBI IC3 2025 Annual Report,#3 by loss
+2025,special_tag,Cryptocurrency nexus,181565,18.0,11300.0,FBI IC3 2025 Annual Report,Dominant payment rail (1008597 total complaints)
+2025,special_tag,AI-related scams (first year tracked),22364,2.2,893.0,FBI IC3 2025 Annual Report,Deepfakes / voice cloning / synthetic media
+2025,demographic,Age 60+ complainants,201000+,20.0+,7700.0,FBI IC3 2025 Annual Report,Up from ~$4.8B in 2024
