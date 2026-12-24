@@ -1,0 +1,21 @@
+dataset,country,role,rank_or_value,impact_out_of_10,professionalism_out_of_10,tech_skill_out_of_10,unit,source,notes
+World Cybercrime Index (2024),Russia,offender_hub,1 (58.39),8.96,8.81,8.73,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Technical malware/targeted attack hub
+World Cybercrime Index (2024),Ukraine,offender_hub,2 (36.44),8.37,8.29,8.24,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Technical malware/targeted attack hub
+World Cybercrime Index (2024),China,offender_hub,3 (27.86),8.22,7.70,7.81,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Core six offender hub
+World Cybercrime Index (2024),United States,offender_hub,4 (25.01),7.99,7.21,7.21,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Balanced high- to low-tech hub
+World Cybercrime Index (2024),Nigeria,offender_hub,5 (21.28),8.25,6.49,5.80,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Scams / advance-fee fraud hub
+World Cybercrime Index (2024),Romania,offender_hub,6 (14.83),7.12,7.04,7.15,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Balanced hub
+World Cybercrime Index (2024),North Korea,offender_hub,7 (10.61),7.91,7.23,7.38,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),State-linked finance/crypto & defense
+World Cybercrime Index (2024),United Kingdom,offender_hub,8 (9.01),7.86,7.21,6.75,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Top 10 WCI
+World Cybercrime Index (2024),Brazil,offender_hub,9 (8.93),6.90,6.35,6.32,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Top 10 WCI
+World Cybercrime Index (2024),India,offender_hub,10 (6.13),7.90,6.60,6.65,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Balanced hub; mid-tech scam specialization
+Microsoft Digital Defense Report,United States,targeted_country,~24-25%,,,,global_customer_impact_share,Microsoft MDDR (2024-2025),#1 most impacted globally
+Microsoft Digital Defense Report,United Kingdom,targeted_country,rank 2,,,,global_impact_rank,Microsoft MDDR (2025),2nd most impacted globally
+Microsoft Digital Defense Report,Israel,targeted_country,rank 3-5,,,,global_impact_rank,Microsoft MDDR (2024-2025),Central target of Iranian ops
+Microsoft Digital Defense Report,India,targeted_country,rank 7-8,,,,global_impact_rank,Microsoft MDDR (2024-2025),High-volume digital ecosystem
+Microsoft Digital Defense Report,Ukraine,targeted_country,primary Russian target,,,,qualitative_rank,Microsoft MDDR (2024-2025),Majority of Russian state-sponsored activity
+FBI IC3 International (2025),Canada,foreign_complainant,7479,,,,complaints,FBI IC3 2025 (ic3.gov),#1 foreign complainant country
+FBI IC3 International (2025),India,foreign_complainant,5879,,,,complaints,FBI IC3 2025 (ic3.gov),#2 foreign complainant country
+FBI IC3 International (2025),United Kingdom,foreign_complainant,4106,,,,complaints,FBI IC3 2025 (ic3.gov),#4 foreign complainant country
+FBI IC3 International (2025),Germany,foreign_complainant,3056,,,,complaints,FBI IC3 2025 (ic3.gov),Top European complainant country
+FBI IC3 International (2025),All foreign combined,foreign_complainant,~1600,,,,USD_million_losses,FBI IC3 2025 (ic3.gov),200+ countries; cross-border filings
