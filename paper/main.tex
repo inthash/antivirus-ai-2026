@@ -1,0 +1,235 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{longtable}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  citecolor=green!45!black,
+  urlcolor=blue!65!black
+}
+
+\newtheorem{proposition}{Proposition}
+
+\title{\textbf{Are Traditional Antiviruses Still Relevant in the 2026 AI Era?}\\[4pt]
+\large A Step-by-Step Study: From Plain Basics and a Real PC Incident to Data Analysis and Mathematical Models}
+\author{Working Research Draft --- Mathematics \& Cybersecurity Project}
+\date{December 24, 2026 (Draft v0.2 --- Basic-First Structure)}
+
+\begin{document}
+\maketitle
+
+\section*{Preface: Conflict of Interest \& Personal Incident Disclosure}
+This research project began with a real incident on the author's own laptop. On \textbf{October 29, 2026}, the author downloaded a pirated game through a web browser. That download introduced malware loaders disguised as legitimate programming folders. Over the following weeks, suspicious activity resulted in the compromise of three personal accounts: \textbf{Gmail, Spotify, and Steam}.
+
+On \textbf{December 23--24, 2026}, instead of purchasing a paid third-party antivirus suite, the author used an AI coding/system assistant (\emph{Antigravity}) alongside built-in \textbf{Microsoft Defender} to inspect startup items, find suspicious scheduled tasks and folders, delete the malicious loader artifacts, and run a Defender Quick Scan. Because the author directly experienced the breach, relied on an AI assistant for cleanup, and still cannot prove with 100\% certainty that nothing deeper remains hidden on the disk or in admin-only Defender exclusions, this paper discloses both personal stake and observer bias up front. The incident is treated strictly as a \emph{motivating single-computer case study ($N=1$)}, not as a universal sample.
+
+\begin{abstract}
+Many everyday Windows users wonder in 2026 whether paying for a third-party antivirus (AV) is still necessary when Microsoft Defender is built into Windows and AI assistants can inspect suspicious files directly. This draft builds the question \emph{from the ground up}. First, we explain the core concepts in plain language: traditional antivirus, infostealers, session cookies, Living-off-the-Land (LOLBin) loaders, and AI agents. Second, we document the October--December 2026 case study transparently. Third, we present all data collected so far---together with every source, URL, DOI, and verification caveat---before introducing basic comparisons and statistical summaries. Finally, we outline a step-by-step progression toward more advanced mathematical models (placed initially in the Appendix so readers can follow from basics upward).
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+% ============================================================================
+\section{Part 1: The Basics (Plain-Language Foundations)}
+Before writing any equations, we define the five key ideas that appear throughout this study:
+
+\begin{enumerate}
+  \item \textbf{Traditional Antivirus (AV) \& Microsoft Defender:} Software that constantly watches files, downloads, and running programs in real time (often with a deep operating-system driver). It looks for known bad fingerprints (\emph{signatures}) and suspicious behavior (\emph{heuristics}). Microsoft Defender is the free antivirus already built into Windows.
+  \item \textbf{Infostealer Malware:} Malware whose main goal is not locking your screen for ransom, but quietly copying saved passwords, browser history, crypto wallets, and active \emph{session cookies} in seconds.
+  \item \textbf{Session Cookies \& Why 2FA Can Still Be Bypassed:} When you log into Gmail, Spotify, or Steam and pass two-factor authentication (2FA), your browser stores a temporary ``logged-in pass'' (a session cookie). As analyzed by Pazmi\~no Ortiz et al.~\cite{ortiz2025cookie}, stealing that cookie lets an attacker reuse your already-logged-in session without needing your password or 2FA code.
+  \item \textbf{Living-off-the-Land (LOLBin) Loaders:} Instead of shipping an obvious virus executable, attackers trick legitimate, trusted Windows tools (such as \texttt{cmd.exe} or \texttt{MSBuild.exe}) into launching hidden malicious payloads. Because the tools themselves look normal, basic checks can miss them. The open-source \textbf{LOLBAS} catalog tracks 245 such Windows entries (136 built-in binaries, 82 Microsoft-signed secondary binaries, 17 libraries, and 10 scripts).
+  \item \textbf{AI Coding / System Agents (e.g., Antigravity, Claude):} Large Language Models (LLMs) that can run shell commands, read scripts, explain obfuscated code, and cross-check logs in plain English. Crucially, unlike a real-time AV driver, an AI agent usually acts \emph{only when you ask it to}---meaning it is reactive (post-incident triage) rather than continuously blocking threats in milliseconds.
+\end{enumerate}
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabular}{p{3.0cm}p{3.7cm}p{3.7cm}p{3.8cm}}
+\toprule
+\textbf{Feature} & \textbf{Microsoft Defender (Free)} & \textbf{Paid Third-Party AV} & \textbf{AI Agent (Antigravity / Claude)} \\
+\midrule
+Runs 24/7 in real time? & Yes & Yes & No (runs on demand) \\
+Kernel / OS-level visibility? & Yes & Yes & Limited (depends on permissions) \\
+Explains obfuscated scripts? & No (short threat label) & No (short threat label) & Yes (detailed reasoning) \\
+Blocks fast cookie theft? & Sometimes (if detected first) & Sometimes (if detected first) & No (unless run before infection) \\
+Main risk / weakness & Detection dips; user exclusions & Subscription cost; false alarms & Hallucinations; blind to hidden layers \\
+\bottomrule
+\end{tabular}
+\caption{Plain-language comparison of the three defensive approaches studied in this paper.}
+\label{tab:basics}
+\end{table}
+
+% ============================================================================
+\section{Part 2: Our Real Case Study (October 29 -- December 24, 2026)}
+Table~\ref{tab:timeline} traces what actually happened on the author's PC between the initial download and the AI-assisted cleanup.
+
+\begin{table}[h!]
+\centering
+\small
+\begin{tabular}{p{3.0cm}p{11.5cm}}
+\toprule
+\textbf{Date (IST)} & \textbf{Event / Observed Evidence} \\
+\midrule
+Oct 29, 2026 & Pirated game downloaded via browser. Four disguised C\# project folders staged in \texttt{AppData}: \texttt{WebCache\textbackslash NuGetFrameworks}, \texttt{Notifications\textbackslash Antlr3Runtime}, \texttt{Protect\textbackslash Antlr3Runtime}, and \texttt{Renesas\textbackslash USB3 Runtime} (with a fifth folder, \texttt{INetCache\textbackslash Antlr3Runtime}, referenced by a task and later already absent). \\
+Nov 2026 (approx.) & Suspicious account activity; author reports Gmail, Spotify, and Steam accounts compromised. Defender also flagged \texttt{D:\textbackslash Games\textbackslash utweb\_installer.exe} (\texttt{PUABundler:Win32/uTorrent\_BundleInstaller}) on Nov 15, 2026. \\
+Dec 23, 2026 (22:04) & Author noticed a \texttt{cmd.exe} window flashing at startup and asked Antigravity to check for crypto mining (\textbf{55-day gap} since Oct 29 staging). \\
+Dec 23--24, 2026 & Investigation uncovered obfuscated \texttt{build.cmd} scripts, hash-mismatched 252\,KB \texttt{MSBuild.exe} binaries, and 17.2--19.4\,MB opaque \texttt{Resources.resx} blobs. Two logon scheduled tasks impersonating Windows names (\texttt{\textbackslash SearchHost} and \texttt{\textbackslash spoolsv}) triggered \texttt{build.cmd} at startup. Defender quarantined flagged files as \texttt{Trojan:BAT/Runner.SUR!MTB} and \texttt{VirTool:Script/Embiltarg.A} (Severity~5). \\
+Dec 24, 2026 (00:29) & Both malicious scheduled tasks and all four loader folders were removed. Trace checks (startup keys, proxy, browser policies, BITS jobs) came back clean, and a Defender Quick Scan finished with 0 new detections. \\
+\textbf{Still Unknown} & Admin-only Defender exclusions could not be checked; the encrypted \texttt{Resources.resx} blobs were never unpacked (so the exact final payload---miner vs.\ infostealer---remains unconfirmed); \texttt{hosts} fake-FitGirl redirects (\texttt{109.94.209.70}) and the BitTorrent Web startup entry were left untouched. \\
+\bottomrule
+\end{tabular}
+\caption{Timeline of the motivating single-host incident (Oct 29 -- Dec 24, 2026).}
+\label{tab:timeline}
+\end{table}
+
+% ============================================================================
+\section{Part 3: All Collected Data \& Sources (Full Transparency)}
+All raw CSV files live in \texttt{data/} and every URL, DOI, and caveat is recorded in \texttt{SOURCES.md}. Below are the complete tables currently in our dataset.
+
+\subsection{AV-Comparatives 2026 Real-World Protection Data ($n = 400$ Tests per Vendor)}
+\begin{table}[h!]
+\centering
+\small
+\begin{tabular}{llrrrrl}
+\toprule
+\textbf{Vendor / Product} & \textbf{Test Cycle} & \textbf{Blocked} & \textbf{Missed} & \textbf{Rate (\%)} & \textbf{False Alarms} & \textbf{Award} \\
+\midrule
+Kaspersky Premium & Feb--May 2026 & 399 & 1 & 99.8 & 3 & ADVANCED+ \\
+Bitdefender Total Security & Feb--May 2026 & 398 & 2 & 99.5 & 5 & ADVANCED+ \\
+Avast One / Free AV & Feb--May 2026 & 397 & 3 & 99.3 & 5 & ADVANCED+ \\
+AVG AntiVirus Free & Feb--May 2026 & 397 & 3 & 99.3 & 5 & ADVANCED+ \\
+Norton AntiVirus Plus / 360 & Feb--May 2026 & 397 & 3 & 99.3 & 5 & ADVANCED+ \\
+\textbf{Microsoft Defender} & \textbf{Feb--May 2026} & \textbf{396} & \textbf{4} & \textbf{99.0} & \textbf{0} & \textbf{ADVANCED+} \\
+Malwarebytes Premium & Feb--May 2026 & 395 & 5 & 98.8 & 39 & STANDARD \\
+ESET HOME Security & Feb--May 2026 & 394 & 6 & 98.5 & 2 & ADVANCED \\
+Trend Micro Internet Security & Feb--May 2026 & 393 & 7 & 98.3 & 83 & TESTED \\
+\midrule
+\textbf{Microsoft Defender} & \textbf{Jul--Oct 2026} & \textbf{389} & \textbf{11} & \textbf{97.3} & \textbf{28} & \textbf{STANDARD} \\
+\bottomrule
+\end{tabular}
+\caption{Partial AV-Comparatives 2026 dataset (\texttt{data/av\_comparatives\_2026.csv}; 9 of 20 vendors collected so far). Remaining 11 vendors and official PDF URLs will be added next.}
+\label{tab:avc}
+\end{table}
+
+\subsection{Threat Landscape, Dataset Scale \& LLM Reliability Metrics}
+\begin{table}[h!]
+\centering
+\small
+\begin{tabular}{p{3.0cm}p{5.8cm}r p{4.2cm}}
+\toprule
+\textbf{Category} & \textbf{Metric} & \textbf{Value} & \textbf{Source \& Caveat} \\
+\midrule
+LLM IR Reliability & Omitted critical details in IR summaries & 35\% & Kramer et al.~\cite{kramer2025soups} (verify PDF table) \\
+LLM IR Reliability & Factual inaccuracies injected in IR summaries & 42\% & Kramer et al.~\cite{kramer2025soups} (verify PDF table) \\
+Threat Landscape & Infostealer phishing delivery YoY increase & +84\% & IBM X-Force (verify edition year) \\
+Threat Landscape & Attacks using valid accounts (approx.) & $\approx$33\% & IBM X-Force (``nearly 1 in 3'') \\
+Threat Landscape & Ransomware victims w/ prior stealer/cred leak (1 yr) & 73\% & Verizon DBIR (verify edition \& $N$) \\
+Threat Landscape & Prior cred compromise within 95 days of ransomware & 50\% & Verizon DBIR (verify edition \& $N$) \\
+Threat Landscape & Compromised corp-login devices unmanaged/BYOD & 46\% & Verizon DBIR (30\% enterprise) \\
+Dataset Scale & EMBER2024 total files (6 formats, 2,568 features) & 3,238,315 & Joyce et al.~\cite{joyce2025ember2024} \\
+Dataset Scale & EMBER2024 evasive AV-bypass challenge set & 6,315 & Joyce et al.~\cite{joyce2025ember2024} \\
+Dataset Scale & BODMAS timestamped PE files (581 families) & 134,435 & BODMAS (2019--2020) \\
+Dataset Scale & SOREL-20M approximate PE scale & $\approx$20M & Sophos--ReversingLabs (2020) \\
+Dataset Scale & LOLBAS Windows entries & 245 & LOLBAS Project GitHub \\
+\bottomrule
+\end{tabular}
+\caption{Key empirical metrics from \texttt{data/threat\_and\_llm\_metrics.csv}. Full URLs and DOIs are documented in \texttt{SOURCES.md}.}
+\label{tab:metrics}
+\end{table}
+
+% ============================================================================
+\section{Part 4: First Simple Finding (Plain Numbers Before Heavy Math)}
+At first glance in Table~\ref{tab:avc}, paid suites like Bitdefender (99.5\%, 398/400) or Kaspersky (99.8\%, 399/400) appear to beat Microsoft Defender (99.0\%, 396/400). Yet on 400 tests, \textbf{99.5\% vs.\ 99.0\% is literally just 2 files out of 400} (2 missed vs.\ 4 missed). And Defender had \textbf{0 false alarms} in Feb--May 2026 compared to 5 for Bitdefender, 39 for Malwarebytes, and 83 for Trend Micro.
+
+Figure~\ref{fig:av_pareto} visualizes both the protection rates (with 95\% confidence intervals computed in Python) and the false-alarm trade-off. When we run a standard statistical test (Fisher's exact test, checking whether a 2-file gap could easily happen by chance), \textbf{none} of the Feb--May 2026 vendors is statistically distinguishable from Defender at the standard $\alpha = 0.05$ threshold (all $p \ge 0.373$; Kaspersky $p=0.373$, Bitdefender $p=0.686$, Avast/AVG/Norton $p=1.000$). Even Defender's drop from 396/400 (99.0\%) in Feb--May to 389/400 (97.3\%) in Jul--Oct yields $p = 0.115$.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_av_pareto.pdf}
+  \caption{AV-Comparatives 2026 partial benchmark ($n=400$ per vendor). Left: 95\% Wilson confidence intervals overlap across vendors. Right: detection rate vs.\ false alarms (\texttt{Microsoft*} marks Jul--Oct 2026).}
+  \label{fig:av_pareto}
+\end{figure}
+
+% ============================================================================
+\section{Part 5: Brief Summaries of the Papers We Found}
+Table~\ref{tab:lit} gives a short, plain-English brief of each paper in \texttt{references.bib}.
+
+\begin{small}
+\begin{longtable}{p{3.0cm}p{2.2cm}p{4.5cm}p{4.6cm}}
+\caption{Plain-English literature briefs (to be deepened collaboratively with full PDFs).}\label{tab:lit}\\
+\toprule
+\textbf{Work} & \textbf{Venue / Year} & \textbf{What They Found (Plain English)} & \textbf{Why It Matters Here} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Work} & \textbf{Venue / Year} & \textbf{What They Found (Plain English)} & \textbf{Why It Matters Here} \\
+\midrule
+\endhead
+Botacin et al.~\cite{botacin2020antiviruses} & Computers \& Security 2020 & Static AV lab scores hide blind spots: web/phishing gaps, detection regression, and up to 30-day lag. & Explains why a ``99\% AV score'' does not mean 99\% safety against pirated loaders. \\
+Pazmi\~no Ortiz et al.~\cite{ortiz2025cookie} & Future Internet 2025 & Modern MaaS infostealers steal session cookies via LOLBins, bypassing passwords and 2FA. & Explains how Gmail, Spotify, and Steam got hijacked. \\
+NIST SP 800-61r3~\cite{nist80061r3} & NIST 2025 & Frames incident response around risk management: clean vs.\ rebuild depends on risk tolerance. & Explains why ``looks clean'' is different from ``guaranteed clean.'' \\
+Kramer et al.~\cite{kramer2025soups} & USENIX SOUPS 2025 & LLMs omitted key IR details in 35\% of summaries and added factual errors in 42\%. & Shows AI agents help triage but cannot be trusted blindly. \\
+Agent-Lock~\cite{agentlock2026ndss} & NDSS 2026 & Adds rule-based guardrails around SOC AI agents to curb hallucinations and prompt injections. & Blueprint for safe human-in-the-loop AI cleanup. \\
+Toda \& Mori~\cite{toda2026chase} & arXiv 2026 & CHASE uses collaborating LLM agents inside sandboxes to dissect malicious PyPI packages. & Shows where AI agents shine: reading tricky code/scripts. \\
+Saul et al.~\cite{saul2026trident} & arXiv 2026 & Trident uses LLMs to turn sandbox logs into behavior rules, paired with a classic ML tree. & Best-of-both-worlds hybrid: AV/ML + LLM reasoning. \\
+Zheng et al.~\cite{zheng2025maleval} & arXiv 2025 & MalEval tests LLMs on detailed behavior auditing, not just ``bad/good'' labels. & Shows LLMs miss pieces of multi-stage attack chains. \\
+Saha et al.~\cite{saha2025malaware} & arXiv 2025 & MaLAware converts raw sandbox JSON into plain-English summaries for analysts. & Matches how Antigravity explained \texttt{build.cmd} clearly. \\
+Jelodar et al.~\cite{jelodar2025survey} & arXiv 2025 & Broad survey of LLMs for code, malware analysis, and reverse engineering. & Gives taxonomy and background context. \\
+Joyce et al.~\cite{joyce2025ember2024} & arXiv 2025 & EMBER2024 releases 3.24M files plus 6,315 evasive AV-bypass samples. & Ideal dataset for future hands-on Python ML tests. \\
+Axelsson~\cite{axelsson2000baserate} & ACM TISSEC 2000 & Bayes' rule shows false alarms overwhelm alerts when real malware is rare. & Connects false-alarm counts to everyday usability. \\
+Gordon \& Loeb~\cite{gordon2002economics} & ACM TISSEC 2002 & Optimal security spend never exceeds $1/e \approx 36.8\%$ of expected loss. & Frames whether paid AV is worth the money. \\
+Kephart \& White~\cite{kephart1991epidemics} & IEEE S\&P 1991 & Classic epidemic math for how computer viruses spread across networks. & Historical root of mathematical malware modeling. \\
+\bottomrule
+\end{longtable}
+\end{small}
+
+% ============================================================================
+\section{Part 6: Step-by-Step Roadmap (Building Up Gradually)}
+Rather than jumping straight into heavy mathematics, our workflow builds in clear levels:
+\begin{itemize}
+  \item \textbf{Level 1 (Basics --- Current Focus):} Complete the remaining 11 AV-Comparatives vendors, pull AV-TEST 2025--2026 scores, verify exact edition years/authors in \texttt{SOURCES.md}, and refine plain-English explanations.
+  \item \textbf{Level 2 (Introductory Statistics):} Proportions, confidence intervals, Fisher's exact test, and \emph{how large a test set $n$ you actually need} to tell 99.0\% apart from 99.5\%.
+  \item \textbf{Level 3 (Introductory Probability --- Bayes' Rule):} Axelsson's base-rate fallacy and ``if 3 scans say clean, what is the chance something is still hidden?''
+  \item \textbf{Level 4 (Timing \& Dependence):} Why a fast stealer beats a 55-day late cleanup, and why AV + AI share blind spots.
+  \item \textbf{Level 5 (Decision Theory \& Economics --- Optional Extension):} Gordon--Loeb investment bounds, optimal stopping (when to wipe Windows), and optional game theory or EMBER2024 ML drift experiments.
+\end{itemize}
+
+\newpage
+\appendix
+\section{Preview of Prototype Mathematical Models (For Later Levels)}
+The plots below were generated by \texttt{src/models\_and\_plots.py} as early prototypes for Levels~3--5. All parameters other than the AV-Comparatives block rates are \textbf{illustrative sensitivity values} (not measured rates) and will be introduced gently, step by step, in later drafts.
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.82\textwidth]{figures/fig2_base_rate_fallacy.pdf}
+  \caption{Level 3 preview: Axelsson (2000) Bayesian PPV vs.\ malware base rate $q$ (illustrative per-event FPRs).}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_survival_and_independence.pdf}
+  \caption{Level 4 preview: Competing-risks race between fast exfiltration and delayed cleanup (left), and correlated common-mode failure between AV and AI triage (right).}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_gordon_loeb_and_posterior.pdf}
+  \caption{Level 5 preview: Gordon--Loeb (2002) optimal spend bound (left) and Bayesian residual-risk floor proving repeated user-mode clean checks cannot certify zero hidden risk when $1-c > 0$ (right).}
+\end{figure}
+
+\begin{figure}[h!]
+  \centering
+  \includegraphics[width=0.95\textwidth]{figures/fig5_markov_strategies.pdf}
+  \caption{Level 5 preview: Monte Carlo comparison ($N=100{,}000$, log scale) conditional on executing one malicious installer. Only the AV block rates are empirical; post-execution parameters are illustrative.}
+\end{figure}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
