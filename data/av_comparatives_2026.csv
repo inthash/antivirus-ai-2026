@@ -1,0 +1,11 @@
+vendor,product,cycle,n_tests,blocked_count,compromised_count,protection_pct,false_positives,award,notes
+Kaspersky,Kaspersky Premium,2026-02_to_2026-05,400,399,1,99.8,3,ADVANCED+,AV-Comparatives Real-World Protection Test (20 products evaluated)
+Bitdefender,Bitdefender Total Security,2026-02_to_2026-05,400,398,2,99.5,5,ADVANCED+,AV-Comparatives Real-World Protection Test
+Avast,Avast One Free / Free Antivirus,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Real-World Protection Test
+AVG,AVG AntiVirus Free,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Real-World Protection Test
+Norton,Norton AntiVirus Plus / 360,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Real-World Protection Test
+Microsoft,Microsoft Defender Antivirus,2026-02_to_2026-05,400,396,4,99.0,0,ADVANCED+,AV-Comparatives Real-World Protection Test
+Malwarebytes,Malwarebytes Premium,2026-02_to_2026-05,400,395,5,98.8,39,STANDARD,AV-Comparatives Real-World Protection Test
+ESET,ESET HOME Security,2026-02_to_2026-05,400,394,6,98.5,2,ADVANCED,AV-Comparatives Real-World Protection Test
+Trend Micro,Trend Micro Internet Security,2026-02_to_2026-05,400,393,7,98.3,83,TESTED,AV-Comparatives Real-World Protection Test
+Microsoft,Microsoft Defender Antivirus,2026-07_to_2026-10,400,389,11,97.3,28,STANDARD,AV-Comparatives Real-World Protection Test (longitudinal drop vs Feb-May)
