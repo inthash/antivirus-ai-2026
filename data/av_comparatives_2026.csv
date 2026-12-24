@@ -1,19 +1,22 @@
 vendor,product,cycle,n_tests,blocked_count,compromised_count,protection_pct,false_positives,award,notes
-Kaspersky,Kaspersky Premium,2026-02_to_2026-05,400,399,1,99.8,3,ADVANCED+,AV-Comparatives Real-World Protection Test (20 products evaluated)
-Bitdefender,Bitdefender Total Security,2026-02_to_2026-05,400,398,2,99.5,5,ADVANCED+,AV-Comparatives Real-World Protection Test
-Avast,Avast One Free / Free Antivirus,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Real-World Protection Test
-AVG,AVG AntiVirus Free,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Real-World Protection Test
-Norton,Norton AntiVirus Plus / 360,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Real-World Protection Test
-Microsoft,Microsoft Defender Antivirus,2026-02_to_2026-05,400,396,4,99.0,0,ADVANCED+,AV-Comparatives Real-World Protection Test
+Kaspersky,Kaspersky Premium,2026-02_to_2026-05,400,399,1,99.8,3,ADVANCED+,AV-Comparatives Feb-May 2026 (20 products; verify official PDF)
+Bitdefender,Bitdefender Total Security,2026-02_to_2026-05,400,398,2,99.5,5,ADVANCED+,AV-Comparatives Feb-May 2026
+Avast,Avast One Free / Free Antivirus,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Feb-May 2026
+AVG,AVG AntiVirus Free,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Feb-May 2026
+Norton,Norton AntiVirus Plus / 360,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Feb-May 2026
+Microsoft,Microsoft Defender Antivirus,2026-02_to_2026-05,400,396,4,99.0,0,ADVANCED+,AV-Comparatives Feb-May 2026
 TotalAV,TotalAV Premium,2026-02_to_2026-05,400,396,4,99.0,,,FP/award to verify from official AV-Comparatives PDF
 F-Secure,F-Secure Internet Security,2026-02_to_2026-05,400,395,5,98.8,,,FP/award to verify from official AV-Comparatives PDF
-Malwarebytes,Malwarebytes Premium,2026-02_to_2026-05,400,395,5,98.8,39,STANDARD,AV-Comparatives Real-World Protection Test
-ESET,ESET HOME Security,2026-02_to_2026-05,400,394,6,98.5,2,ADVANCED,AV-Comparatives Real-World Protection Test
+Malwarebytes,Malwarebytes Premium,2026-02_to_2026-05,400,395,5,98.8,39,STANDARD,AV-Comparatives Feb-May 2026
+ESET,ESET HOME Security,2026-02_to_2026-05,400,394,6,98.5,2,ADVANCED,AV-Comparatives Feb-May 2026
 K7,K7 Total Security,2026-02_to_2026-05,400,394,6,98.5,,,FP/award to verify from official AV-Comparatives PDF
 McAfee,McAfee Total Protection,2026-02_to_2026-05,400,394,6,98.5,,,FP/award to verify from official AV-Comparatives PDF
-Trend Micro,Trend Micro Internet Security,2026-02_to_2026-05,400,393,7,98.3,83,TESTED,AV-Comparatives Real-World Protection Test
+Trend Micro,Trend Micro Internet Security,2026-02_to_2026-05,400,393,7,98.3,83,TESTED,AV-Comparatives Feb-May 2026
 G DATA,G DATA Total Security,2026-02_to_2026-05,400,391,9,97.8,,,Award impacted by FP; verify exact FP from PDF
 Panda,Panda Free Antivirus,2026-02_to_2026-05,400,386,14,96.5,,,FP/award to verify from official AV-Comparatives PDF
 VIPRE,VIPRE Advanced Security,2026-02_to_2026-05,400,384,16,96.0,,,FP/award to verify from official AV-Comparatives PDF
 Quick Heal,Quick Heal Total Security,2026-02_to_2026-05,400,368,32,92.0,,,FP/award to verify from official AV-Comparatives PDF
-Microsoft,Microsoft Defender Antivirus,2026-07_to_2026-10,400,389,11,97.3,28,STANDARD,AV-Comparatives Real-World Protection Test (longitudinal drop vs Feb-May)
+Avast,Avast Free Antivirus,2026-07_to_2026-10,400,400,0,100.0,,ADVANCED+,AV-Comparatives Jul-Oct 2026; exact FP pending PDF
+AVG,AVG AntiVirus Free,2026-07_to_2026-10,400,400,0,100.0,,ADVANCED+,AV-Comparatives Jul-Oct 2026; exact FP pending PDF
+Bitdefender,Bitdefender Total Security,2026-07_to_2026-10,400,396,4,99.0,1,ADVANCED+,AV-Comparatives Jul-Oct 2026
+Microsoft,Microsoft Defender Antivirus,2026-07_to_2026-10,400,389,11,97.3,28*,STANDARD,*Source conflict: Microsoft thread cites 28 FP while ExpressSupport cites 0 FP — verify official PDF
