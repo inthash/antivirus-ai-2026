@@ -1,0 +1,12 @@
+section,category_or_metric,value,unit,period_or_edition,source,verification_status,notes
+Piracy Sector Risk,Software cracks / keygens / patchers,Highest (~50-100% risk noted qualitatively),risk_tier,Industry consensus,ReasonLabs / AV industry summaries,Verify exact quantitative sample % in primary report,Requires running privileged native executables
+Piracy Sector Risk,Pirated games / cracks / mods / cheats,>19000000,attempted_attacks_per_yr,Single annual cycle,Kaspersky gaming telemetry,Verify exact report year & PDF,Account stealers (Steam/Epic/Discord) & droppers
+Piracy Sector Risk,Pirated movies / TV / streaming sites,~33% (1 in 3 sites expose malware),percent_of_sites,Landmark study,Digital Citizens Alliance / RiskIQ,Verify publication year in primary report,Drive-by ads / fake codecs / hijackers; up to 28x mainstream risk cited
+Attacker Motives,Financial gain,88-98,percent_of_breaches,DBIR 2024-2026 (~95%+ 2024; ~88% 2025),Verizon DBIR,Verify exact annual figures in PDFs,Dominant global motive across years
+Attacker Motives,Espionage,2-5 (up to 17-18 in select verticals),percent_of_breaches,DBIR 2024-2026,Verizon DBIR,Verify exact annual figures in PDFs,Higher in public administration / state targeting
+Attacker Motives,Fun / Grudge / Ideology,<=1 each (grudge 1-3 in insiders),percent_of_breaches,DBIR 2024-2026,Verizon DBIR,Verify exact annual figures in PDFs,Minor share of confirmed breaches
+Breach Types / Actions,Malware involved in confirmed breaches,63,percent_of_breaches,DBIR 2026,Verizon DBIR 2026,Verified via web summary,Broad malware action category
+Breach Types / Actions,Ransomware share of confirmed breaches,44 (2025) -> 48 (2026),percent_of_breaches,DBIR 2025-2026,Verizon DBIR,Verified via web summary,88% of SMB breaches in 2025; 69% refused to pay in 2026
+Breach Types / Actions,Vulnerability exploitation (initial access),31,percent_of_breaches,DBIR 2026,Verizon DBIR 2026,Verified via web summary,Overtook credential abuse as #1 initial entry vector for first time
+Breach Types / Actions,Credential compromise present overall,~39,percent_of_breaches,DBIR 2026,Verizon DBIR 2026,Verified via web summary,22,000+ breaches across 145 countries analyzed in 2026 DBIR
+Breach Types / Actions,Prior infostealer/cred leak before ransomware,73 (1 yr) / 50 (within 95 days),percent_of_victims,DBIR 2025-2026,Verizon DBIR,Verified via web summary,Direct infostealer-to-ransomware pipeline
