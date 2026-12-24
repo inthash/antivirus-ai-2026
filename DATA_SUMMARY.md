@@ -121,3 +121,49 @@ File: `data/av_comparatives_2026.csv` (`n = 400` tests per vendor; 9 of 20 Feb�
 2. Exact AV-TEST yearly December malware snapshots (2008–2025) from `av-test.org`.
 3. Primary PDF checks for exact edition years / sample sizes: Verizon DBIR, IBM X-Force, Kaspersky gaming report, Microsoft MDDR, Digital Citizens Alliance, ReasonLabs.
 4. Full 2026 FBI IC3 & ITRC reports (expected early 2027) and NDSS 2026 *Agent-Lock* author list.
+
+---
+
+## 9. Expanded Findings: Full AV Table, India Data, Infostealer Economics & Top Piracy Countries
+
+Added in `data/av_comparatives_2026.csv` (now **17 of 20** Feb–May 2026 vendors) and `data/india_cybercrime_and_stealer_economics.csv`:
+
+### A. AV-Comparatives Feb–May 2026 (`n = 400`, 17 vendors recorded; verify missing FP/awards from PDF)
+| Vendor / Product | Blocked | Missed | Rate | FP | Award |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| Kaspersky Premium | 399 | 1 | 99.8% | 3 | ADVANCED+ |
+| Bitdefender Total Security | 398 | 2 | 99.5% | 5 | ADVANCED+ |
+| Avast / AVG / Norton | 397 | 3 | 99.3% | 5 | ADVANCED+ |
+| Microsoft Defender / TotalAV* | 396 | 4 | 99.0% | 0 / — | ADVANCED+ / — |
+| F-Secure* / Malwarebytes | 395 | 5 | 98.8% | — / 39 | — / STANDARD |
+| ESET / K7* / McAfee* | 394 | 6 | 98.5% | 2 / — / — | ADVANCED / — / — |
+| Trend Micro | 393 | 7 | 98.3% | 83 | TESTED |
+| G DATA Total Security* | 391 | 9 | 97.8% | — | (adjusted for FP) |
+| Panda Free Antivirus* | 386 | 14 | 96.5% | — | — |
+| VIPRE Advanced Security* | 384 | 16 | 96.0% | — | — |
+| Quick Heal Total Security* | 368 | 32 | 92.0% | — | — |
+
+*\*False-positive counts and award tiers pending verification against the official AV-Comparatives PDF.*
+
+### B. India Cybercrime & Technical Incidents (2022–2025)
+| Year | CERT-In Incidents | I4C/NCRP Financial Fraud Losses | Notes |
+| :---: | :---: | :---: | :--- |
+| 2022 | ~13.91 lakh (1.39M) | ~₹2,290–2,350 Cr | |
+| 2023 | ~15.92 lakh (1.59M) | ~₹7,463–7,465 Cr | |
+| 2024 | ~20.41 lakh (2.04M) | ~₹22,845–22,849 Cr | +200%+ YoY loss surge |
+| 2025 | ~29.44 lakh (2.94M) | ~₹19,812–22,495 Cr | CERT-In +44% YoY (>2× 2022); NCRB formal FIRs rose from ~52k to 86k+/yr |
+
+### C. Infostealer Economics & May 2025 Lumma Takedown
+- **Lumma Stealer takedown (May 2025 — Microsoft DCU, DOJ/FBI, Europol, JC3):** **394,000+ Windows PCs** infected in just two months (Mar 16 – May 16, 2025); **~2,300 C2 domains** seized/sinkholed.
+- **Dark-web MaaS pricing:** Lumma **$250–$1,000+/mo** (source ~$20k), RedLine **$100–$150/mo** (Operation Magnus), Vidar **$100–$250+/mo**; individual **stealer logs** sell for **$1–$100+** each.
+
+### D. MUSO Top Piracy Countries (2024; 216.3B total visits)
+| Rank | Country | Visits (Billions) | Global Share |
+| :---: | :--- | :---: | :---: |
+| 1 | United States | ~26.68B | ~12.33% |
+| 2 | India | ~17.56B | ~8.12% |
+| 3 | Russia | ~15.40B | ~7.12% |
+| 4 | Indonesia | ~12.11B | ~5.60% |
+
+### E. Verified Author Correction
+- **NDSS WOSOC 2026 *Agent-Lock*:** Author **Samuel Addington** (California State University Long Beach / UIUC).
