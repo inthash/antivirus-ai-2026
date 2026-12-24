@@ -1,0 +1,10 @@
+series,year_or_report,metric,value,unit,source,notes
+MUSO Global Piracy,2023,Global piracy website visits,229.4,billion_visits,MUSO,Baseline year
+MUSO Global Piracy,2024,Global piracy website visits,216.3,billion_visits,MUSO,-5.72% YoY; TV/anime dominant; publishing rose
+MUSO Global Piracy,2025,Global piracy website visits,185.6,billion_visits,MUSO,-14.2% YoY; steepest drop since 2020
+Mandiant M-Trends,2024 (2023 activity),Global median dwell time,10,days,Mandiant M-Trends 2024,Down from 16 days in prior report
+Mandiant M-Trends,2025 (2024 activity),Global median dwell time,11,days,Mandiant M-Trends 2025,Slight rise vs prior year
+Mandiant M-Trends,2026 (2025 activity),Global median dwell time,14,days,Mandiant M-Trends 2026,Driven by espionage & DPRK IT-worker ops
+IBM Cost of a Data Breach,2024,Average global breach cost,4.88,USD_million,IBM / Ponemon 2024,Lifecycle 258 days (194 identify + 64 contain)
+IBM Cost of a Data Breach,2025,Average global breach cost,4.44,USD_million,IBM / Ponemon 2025,Phishing ~254 days lifecycle; India ~263 days
+Local Case Study (N=1),2026,Staging-to-triage dwell gap,55,days,Local PC incident log,Oct 29 to Dec 23 2026 (~3.9x 2026 enterprise median)
