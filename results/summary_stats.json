@@ -1,0 +1,82 @@
+{
+  "av_comparatives_statistics": {
+    "defender_feb_may_wilson_95": [
+      97.457,
+      99.61
+    ],
+    "defender_jul_oct_wilson_95": [
+      95.143,
+      98.458
+    ],
+    "defender_longitudinal_fisher_p": 0.115,
+    "fisher_vs_defender_feb_may": {
+      "Kaspersky": {
+        "blocked": 399,
+        "n": 400,
+        "fisher_p_vs_defender_feb_may": 0.3734
+      },
+      "Bitdefender": {
+        "blocked": 398,
+        "n": 400,
+        "fisher_p_vs_defender_feb_may": 0.6863
+      },
+      "Avast": {
+        "blocked": 397,
+        "n": 400,
+        "fisher_p_vs_defender_feb_may": 1.0
+      },
+      "AVG": {
+        "blocked": 397,
+        "n": 400,
+        "fisher_p_vs_defender_feb_may": 1.0
+      },
+      "Norton": {
+        "blocked": 397,
+        "n": 400,
+        "fisher_p_vs_defender_feb_may": 1.0
+      },
+      "Malwarebytes": {
+        "blocked": 395,
+        "n": 400,
+        "fisher_p_vs_defender_feb_may": 1.0
+      },
+      "ESET": {
+        "blocked": 394,
+        "n": 400,
+        "fisher_p_vs_defender_feb_may": 0.7524
+      },
+      "Trend Micro": {
+        "blocked": 393,
+        "n": 400,
+        "fisher_p_vs_defender_feb_may": 0.546
+      }
+    }
+  },
+  "monte_carlo_conditional_on_exposure": {
+    "No AV": {
+      "p_initial_compromise_pct": 100.0,
+      "p_credential_theft_pct": 80.172,
+      "p_residual_persistence_pct": 100.0
+    },
+    "Defender (Jul-Oct)": {
+      "p_initial_compromise_pct": 2.592,
+      "p_credential_theft_pct": 2.094,
+      "p_residual_persistence_pct": 2.592
+    },
+    "Paid AV (Bitdef.)": {
+      "p_initial_compromise_pct": 0.494,
+      "p_credential_theft_pct": 0.396,
+      "p_residual_persistence_pct": 0.494
+    },
+    "Defender + AI + Hygiene\n(no wipe)": {
+      "p_initial_compromise_pct": 2.727,
+      "p_credential_theft_pct": 2.167,
+      "p_residual_persistence_pct": 0.974
+    },
+    "Defender + AI + Wipe\n+ 2FA/Token Revoke": {
+      "p_initial_compromise_pct": 2.709,
+      "p_credential_theft_pct": 0.636,
+      "p_residual_persistence_pct": 0.012
+    }
+  }
+}
