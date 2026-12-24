@@ -1,3 +1,5 @@
-# av-relevance-2026
+# antivirus-ai-2026
 
-Data, Python code, and generated results for the antivirus relevance study.
+Raw datasets for studying antivirus protection and AI-assisted malware triage in 2026.
+
+Parent collection: [Weird_ahh-Projects-](https://github.com/inthash/Weird_ahh-Projects-)
