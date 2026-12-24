@@ -167,3 +167,23 @@ Added in `data/av_comparatives_2026.csv` (now **17 of 20** Feb–May 2026 vendor
 
 ### E. Verified Author Correction
 - **NDSS WOSOC 2026 *Agent-Lock*:** Author **Samuel Addington** (California State University Long Beach / UIUC).
+
+---
+
+## 10. Additional Jul–Oct 2026 AV-Comparatives Rows & Source Conflict Flag
+
+Added to `data/av_comparatives_2026.csv` (archive for Feb–May 2026: `https://www.av-comparatives.org/tests/real-world-protection-test-february-may-2026/`):
+
+| Vendor / Product (Jul–Oct 2026, `n = 400`) | Blocked | Missed | Rate | FP | Award |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| Avast Free Antivirus | 400 | 0 | 100.0% | — | ADVANCED+ |
+| AVG AntiVirus Free | 400 | 0 | 100.0% | — | ADVANCED+ |
+| Bitdefender Total Security | 396 | 4 | 99.0% | 1 | ADVANCED+ |
+| Microsoft Defender Antivirus | 389 | 11 | 97.3% | **28*** | STANDARD |
+
+*\*Source conflict noted: one Microsoft community/Q&A summary reports **28 false positives**, while another summary (`expresssupport.com`) reports **0 false positives** for Defender in Jul–Oct 2026. Must verify directly against the official AV-Comparatives Jul–Oct 2026 PDF.*
+
+### Additional AV-TEST Annual New-Sample Precision
+- **2015:** ~143.9M new malware/PUA samples
+- **2016:** ~115.1M new malware/PUA samples
+- **2019:** ~114.3M new malware/PUA samples
