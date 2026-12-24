@@ -1,0 +1,18 @@
+category,metric_name,value,unit,source_short,verification_status,notes
+LLM IR Reliability,Omission of critical details in IR summaries,35,percent,Kramer et al. (USENIX SOUPS 2025),Verified via web summary,Verify exact table/task breakdown in full PDF
+LLM IR Reliability,Factual inaccuracies injected in IR summaries,42,percent,Kramer et al. (USENIX SOUPS 2025),Verified via web summary,Verify exact table/task breakdown in full PDF
+Threat Landscape,Infostealer phishing delivery YoY increase,84,percent,IBM X-Force Threat Intelligence Index,Verify edition year in full PDF,Also reported up to 180% weekly volume surge in early tracking
+Threat Landscape,Attacks using valid accounts (approx.),33,percent,IBM X-Force Threat Intelligence Index,Verify exact figure in full PDF,Reported as "nearly 1 in 3 attacks"
+Threat Landscape,Ransomware victims with prior infostealer/cred leak (1 yr),73,percent,Verizon DBIR,Verify edition year in full PDF,Verify exact edition and sample size N
+Threat Landscape,Prior cred compromise within 95 days of ransomware,50,percent,Verizon DBIR,Verify edition year in full PDF,Median/half threshold reported at 95 days
+Threat Landscape,Compromised systems w/ corp logins that are unmanaged/BYOD,46,percent,Verizon DBIR,Verify edition year in full PDF,Enterprise-licensed devices: 30%
+Dataset Scale,EMBER2024 total files,3238315,files,Joyce et al. (arXiv:2506.05074),Verified via web summary,6 formats; 2568-dim EMBERv3 features
+Dataset Scale,EMBER2024 evasive AV-bypass challenge set,6315,files,Joyce et al. (arXiv:2506.05074),Verified via web summary,Samples initially evading commercial AV
+Dataset Scale,BODMAS total timestamped PE files,134435,files,BODMAS (Yang et al. 2021),Verified via web summary,57293 malware / 77142 benign across 581 families
+Dataset Scale,SOREL-20M approximate scale,20000000,files,Sophos-ReversingLabs (2020),Verified via web summary,~10M disarmed binaries
+Dataset Scale,LOLBAS documented Windows entries,245,entries,LOLBAS Project,Verified via web summary,136 built-in bins / 82 MS-signed / 17 libs / 10 scripts
+Case Study (Local),Loader staging timestamp to AI triage,55,days,Local incident log (Oct 29 - Dec 23 2026),Directly measured locally,2026-10-29 23:43 to 2026-12-23 22:04 IST
+Case Study (Local),Malicious scheduled tasks removed,2,tasks,Local incident log (Dec 24 2026),Directly measured locally,\SearchHost and \spoolsv
+Case Study (Local),Malware loader directories removed,4,folders,Local incident log (Dec 24 2026),Directly measured locally,WebCache/NuGetFrameworks; Notifications & Protect Antlr3Runtime; Renesas/USB3 Runtime
+Case Study (Local),Opaque Resources.resx payload blob sizes,17.2-19.4,MB,Local incident log (Dec 23 2026),Directly measured locally,17245420 and 19387302 bytes; unencrypted content not inspected
+Case Study (Local),Accounts reported compromised by author,3,accounts,Author self-report (Dec 24 2026),Self-reported,Gmail; Spotify; Steam
