@@ -1,22 +1,31 @@
-vendor,product,cycle,n_tests,blocked_count,compromised_count,protection_pct,false_positives,award,notes
-Kaspersky,Kaspersky Premium,2026-02_to_2026-05,400,399,1,99.8,3,ADVANCED+,AV-Comparatives Feb-May 2026 (20 products; verify official PDF)
-Bitdefender,Bitdefender Total Security,2026-02_to_2026-05,400,398,2,99.5,5,ADVANCED+,AV-Comparatives Feb-May 2026
-Avast,Avast One Free / Free Antivirus,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Feb-May 2026
-AVG,AVG AntiVirus Free,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Feb-May 2026
-Norton,Norton AntiVirus Plus / 360,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,AV-Comparatives Feb-May 2026
-Microsoft,Microsoft Defender Antivirus,2026-02_to_2026-05,400,396,4,99.0,0,ADVANCED+,AV-Comparatives Feb-May 2026
-TotalAV,TotalAV Premium,2026-02_to_2026-05,400,396,4,99.0,,,FP/award to verify from official AV-Comparatives PDF
-F-Secure,F-Secure Internet Security,2026-02_to_2026-05,400,395,5,98.8,,,FP/award to verify from official AV-Comparatives PDF
-Malwarebytes,Malwarebytes Premium,2026-02_to_2026-05,400,395,5,98.8,39,STANDARD,AV-Comparatives Feb-May 2026
-ESET,ESET HOME Security,2026-02_to_2026-05,400,394,6,98.5,2,ADVANCED,AV-Comparatives Feb-May 2026
-K7,K7 Total Security,2026-02_to_2026-05,400,394,6,98.5,,,FP/award to verify from official AV-Comparatives PDF
-McAfee,McAfee Total Protection,2026-02_to_2026-05,400,394,6,98.5,,,FP/award to verify from official AV-Comparatives PDF
-Trend Micro,Trend Micro Internet Security,2026-02_to_2026-05,400,393,7,98.3,83,TESTED,AV-Comparatives Feb-May 2026
-G DATA,G DATA Total Security,2026-02_to_2026-05,400,391,9,97.8,,,Award impacted by FP; verify exact FP from PDF
-Panda,Panda Free Antivirus,2026-02_to_2026-05,400,386,14,96.5,,,FP/award to verify from official AV-Comparatives PDF
-VIPRE,VIPRE Advanced Security,2026-02_to_2026-05,400,384,16,96.0,,,FP/award to verify from official AV-Comparatives PDF
-Quick Heal,Quick Heal Total Security,2026-02_to_2026-05,400,368,32,92.0,,,FP/award to verify from official AV-Comparatives PDF
-Avast,Avast Free Antivirus,2026-07_to_2026-10,400,400,0,100.0,,ADVANCED+,AV-Comparatives Jul-Oct 2026; exact FP pending PDF
-AVG,AVG AntiVirus Free,2026-07_to_2026-10,400,400,0,100.0,,ADVANCED+,AV-Comparatives Jul-Oct 2026; exact FP pending PDF
-Bitdefender,Bitdefender Total Security,2026-07_to_2026-10,400,396,4,99.0,1,ADVANCED+,AV-Comparatives Jul-Oct 2026
-Microsoft,Microsoft Defender Antivirus,2026-07_to_2026-10,400,389,11,97.3,28*,STANDARD,*Source conflict: Microsoft thread cites 28 FP while ExpressSupport cites 0 FP — verify official PDF
+vendor,product,cycle,n_tests,blocked_count,compromised_count,protection_pct,false_positives,award,engine_family,notes
+Kaspersky,Kaspersky Premium,2026-02_to_2026-05,400,399,1,99.8,3,ADVANCED+,Kaspersky,AV-Comparatives Feb-May 2026 (20 products; 7 ADVANCED+)
+Bitdefender,Bitdefender Total Security,2026-02_to_2026-05,400,398,2,99.5,5,ADVANCED+,Bitdefender,AV-Comparatives Feb-May 2026
+Avast,Avast One Free / Free Antivirus,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,Gen Digital,AV-Comparatives Feb-May 2026; shares core engine with AVG & Norton
+AVG,AVG AntiVirus Free,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,Gen Digital,AV-Comparatives Feb-May 2026; shares core engine with Avast & Norton
+Norton,Norton AntiVirus Plus / 360,2026-02_to_2026-05,400,397,3,99.3,5,ADVANCED+,Gen Digital,AV-Comparatives Feb-May 2026; shares core engine with Avast & AVG
+Microsoft,Microsoft Defender Antivirus,2026-02_to_2026-05,400,396,4,99.0,0,ADVANCED+,Microsoft,AV-Comparatives Feb-May 2026
+TotalAV,TotalAV Premium,2026-02_to_2026-05,400,396,4,99.0,,ADVANCED+,Avira,AV-Comparatives Feb-May 2026; 7th ADVANCED+ product; Avira engine; exact FP pending PDF
+F-Secure,F-Secure Internet Security,2026-02_to_2026-05,400,395,5,98.8,,,Avira,Avira engine; exact FP/award pending official PDF
+Malwarebytes,Malwarebytes Premium,2026-02_to_2026-05,400,395,5,98.8,39,STANDARD,Malwarebytes,AV-Comparatives Feb-May 2026; award reduced by 39 FPs
+ESET,ESET HOME Security,2026-02_to_2026-05,400,394,6,98.5,2,ADVANCED,ESET,AV-Comparatives Feb-May 2026
+K7,K7 Total Security,2026-02_to_2026-05,400,394,6,98.5,,,K7,Exact FP/award pending official PDF
+McAfee,McAfee Total Protection,2026-02_to_2026-05,400,394,6,98.5,,,McAfee,Exact FP/award pending official PDF
+Trend Micro,Trend Micro Internet Security,2026-02_to_2026-05,400,393,7,98.3,83,TESTED,Trend Micro,AV-Comparatives Feb-May 2026; award reduced by 83 FPs
+G DATA,G DATA Total Security,2026-02_to_2026-05,400,391,9,97.8,,,Bitdefender,Bitdefender engine; award adjusted by FP; exact FP pending PDF
+Panda,Panda Free / Dome Advanced,2026-02_to_2026-05,400,386,14,96.5,27,,Panda,FP=27 via web summary (cyberpicks); award pending official PDF
+VIPRE,VIPRE Advanced Security,2026-02_to_2026-05,400,384,16,96.0,3,,Bitdefender,Bitdefender engine; FP=3 via web summary (windowsforum); award pending official PDF
+Quick Heal,Quick Heal Total Security,2026-02_to_2026-05,400,368,32,92.0,6,,Quick Heal,FP=6 via web summary (av-software); award pending official PDF
+Fortect,Fortect PC Suite,2026-02_to_2026-05,400,,,,,Avira,Confirmed in 20-vendor roster; blocked/pct/FP/award pending official PDF
+Sophos,Sophos Home Premium,2026-02_to_2026-05,400,,,,4,,Sophos,Confirmed in 20-vendor roster; FP=4 via web summary; blocked/pct/award pending official PDF
+Total Defense,Total Defense Essential Anti-Virus,2026-02_to_2026-05,400,,,,,Bitdefender,Confirmed in 20-vendor roster; Bitdefender engine; blocked/pct/FP/award pending official PDF
+Avast,Avast Free Antivirus,2026-07_to_2026-10,400,400,0,100.0,,ADVANCED+,Gen Digital,AV-Comparatives Jul-Oct 2026 (9 ADVANCED+ total); exact FP pending PDF
+AVG,AVG AntiVirus Free,2026-07_to_2026-10,400,400,0,100.0,,ADVANCED+,Gen Digital,AV-Comparatives Jul-Oct 2026; exact FP pending PDF
+Norton,Norton 360,2026-07_to_2026-10,400,400,0,100.0,,ADVANCED+,Gen Digital,AV-Comparatives Jul-Oct 2026; exact FP pending PDF
+Bitdefender,Bitdefender Total Security,2026-07_to_2026-10,400,396,4,99.0,1,ADVANCED+,Bitdefender,AV-Comparatives Jul-Oct 2026
+ESET,ESET HOME Security,2026-07_to_2026-10,400,,,,ADVANCED+,ESET,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
+F-Secure,F-Secure Internet Security,2026-07_to_2026-10,400,,,,ADVANCED+,Avira,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
+Kaspersky,Kaspersky,2026-07_to_2026-10,400,,,,ADVANCED+,Kaspersky,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
+McAfee,McAfee,2026-07_to_2026-10,400,,,,ADVANCED+,McAfee,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
+Total Defense,Total Defense Essential Anti-Virus,2026-07_to_2026-10,400,,,,ADVANCED+,Bitdefender,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
+Microsoft,Microsoft Defender Antivirus,2026-07_to_2026-10,400,389,11,97.3,28,STANDARD,Microsoft,Confirmed via microsoft.com Q&A summary: 11 missed & 28 FP (ExpressSupport conflict 0 FP flagged; verify official PDF)
