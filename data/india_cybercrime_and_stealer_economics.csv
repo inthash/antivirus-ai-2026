@@ -7,7 +7,11 @@ India I4C/NCRP,2022,Citizen financial fraud losses,2290-2350,INR_crore,MHA / I4C
 India I4C/NCRP,2023,Citizen financial fraud losses,7463-7465,INR_crore,MHA / I4C / NCRP,Portal-reported losses
 India I4C/NCRP,2024,Citizen financial fraud losses,22845-22849,INR_crore,MHA / I4C / NCRP,+200%+ YoY surge
 India I4C/NCRP,2025,Citizen financial fraud losses,19812-22495,INR_crore,MHA / I4C / NCRP,Across 21-24M financial fraud complaints reported
-India NCRB,Early 2020s -> latest,Formal registered cybercrime FIRs,52000 -> 86000+,cases_per_yr,NCRB Crime in India,Verify exact year-by-year PDF tables
+India NCRB,2020,Formal registered cybercrime FIRs,50035,cases,NCRB Crime in India 2020-2024,Indian Express / NCRB summary
+India NCRB,2021,Formal registered cybercrime FIRs,52974,cases,NCRB Crime in India 2020-2024,+5.9% YoY
+India NCRB,2022,Formal registered cybercrime FIRs,65893,cases,NCRB Crime in India 2020-2024,+24.4% YoY
+India NCRB,2023,Formal registered cybercrime FIRs,86420,cases,NCRB Crime in India 2020-2024,+31.2% YoY
+India NCRB,2024,Formal registered cybercrime FIRs,101928,cases,NCRB Crime in India 2024,First year >1 lakh; 7.3 per lakh pop; ~69-72% fraud motive
 Infostealer Takedown,Lumma Stealer (Mar 16 - May 16 2025),Windows PCs infected (2-month window),394000+,infected_devices,Microsoft DCU / DOJ / FBI / Europol / JC3,May 2025 takedown; ~2300 C2 domains seized/sinkholed
 MaaS Pricing,Lumma Stealer,Monthly subscription,250-1000+,USD_per_month,Threat intel summaries,Full source code valued ~$20000
 MaaS Pricing,RedLine Stealer,Monthly subscription,100-150,USD_per_month,Threat intel summaries,Disrupted by Operation Magnus
