@@ -9,13 +9,15 @@ World Cybercrime Index (2024),North Korea,offender_hub,7 (10.61),7.91,7.23,7.38,
 World Cybercrime Index (2024),United Kingdom,offender_hub,8 (9.01),7.86,7.21,6.75,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Top 10 WCI
 World Cybercrime Index (2024),Brazil,offender_hub,9 (8.93),6.90,6.35,6.32,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Top 10 WCI
 World Cybercrime Index (2024),India,offender_hub,10 (6.13),7.90,6.60,6.65,rank_and_wci_score,Bruce et al. (PLOS ONE 2024),Balanced hub; mid-tech scam specialization
-Microsoft Digital Defense Report,United States,targeted_country,~24-25%,,,,global_customer_impact_share,Microsoft MDDR (2024-2025),#1 most impacted globally
+Microsoft Digital Defense Report,United States,targeted_country,~24-25%,,,,global_customer_impact_share,Microsoft MDDR (2025-2026),#1 most impacted globally
 Microsoft Digital Defense Report,United Kingdom,targeted_country,rank 2,,,,global_impact_rank,Microsoft MDDR (2025),2nd most impacted globally
 Microsoft Digital Defense Report,Israel,targeted_country,rank 3-5,,,,global_impact_rank,Microsoft MDDR (2024-2025),Central target of Iranian ops
-Microsoft Digital Defense Report,India,targeted_country,rank 7-8,,,,global_impact_rank,Microsoft MDDR (2024-2025),High-volume digital ecosystem
+Microsoft Digital Defense Report,India,targeted_country,rank 8 (~2.3%),,,,global_impact_rank_and_share,Microsoft MDDR (2025),Flagged as leading Lumma Stealer focal point
+Microsoft Digital Defense Report,India,targeted_country,rank 7 (~2.5%; tied Japan),,,,global_impact_rank_and_share,Microsoft MDDR (2026),Verify exact table in primary PDF
 Microsoft Digital Defense Report,Ukraine,targeted_country,primary Russian target,,,,qualitative_rank,Microsoft MDDR (2024-2025),Majority of Russian state-sponsored activity
 FBI IC3 International (2025),Canada,foreign_complainant,7479,,,,complaints,FBI IC3 2025 (ic3.gov),#1 foreign complainant country
-FBI IC3 International (2025),India,foreign_complainant,5879,,,,complaints,FBI IC3 2025 (ic3.gov),#2 foreign complainant country
+FBI IC3 International (2025),India,foreign_complainant,5879,,,,complaints,FBI IC3 2025 (ic3.gov),#2 foreign complainant country (note: one prose blurb says #3; count 5879 > Japan 5764 — verify PDF table)
+FBI IC3 International (2025),Japan,foreign_complainant,5764,,,,complaints,FBI IC3 2025 (ic3.gov),#3 foreign complainant country by count (verify PDF table order)
 FBI IC3 International (2025),United Kingdom,foreign_complainant,4106,,,,complaints,FBI IC3 2025 (ic3.gov),#4 foreign complainant country
 FBI IC3 International (2025),Germany,foreign_complainant,3056,,,,complaints,FBI IC3 2025 (ic3.gov),Top European complainant country
 FBI IC3 International (2025),All foreign combined,foreign_complainant,~1600,,,,USD_million_losses,FBI IC3 2025 (ic3.gov),200+ countries; cross-border filings
