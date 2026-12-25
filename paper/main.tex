@@ -20,7 +20,7 @@
 \large Complaints, Global Geography, Piracy, Infostealer Economics,\\
 a 2026 Case Study, and a Baseline Mathematical Framework (2008--2026)}
 \author{Working Research Draft}
-\date{December 25, 2026 (v0.6 --- Verified Empirical Survey + Math Baseline)}
+\date{December 25, 2026 (v0.7 --- Expanded Primary Benchmarks \& FTC Loss Skew)}
 
 \begin{document}
 \maketitle
@@ -52,7 +52,7 @@ Section~\ref{sec:math-baseline} lays out the \emph{baseline mathematical framewo
 \section{What Are All These Complaints About? (2008--2025)}
 Public U.S. complaints reported to the FBI Internet Crime Complaint Center (IC3) rose from \textbf{275,284 (\$265.0M)} in 2008 to \textbf{1,008,597 (\$20.877B)} in 2025---a \textbf{3.66$\times$} rise in complaints, \textbf{78.8$\times$} rise in reported losses, and \textbf{21.5$\times$} rise in mean loss per complaint ($\approx$\$963 $\to$ $\approx$\$20,702). Over the same span, U.S. publicly reported data compromises tracked by the Identity Theft Resource Center (ITRC) climbed \textbf{7.40$\times$}, from \textbf{449} (2008) to \textbf{3,322} (2025).
 
-A crucial 2025 finding directly reframes the ``antivirus'' question: roughly \textbf{85\% (\$17.7B of \$20.877B)} of reported IC3 losses stemmed from \textbf{cyber-enabled fraud and social engineering} rather than direct technical exploits alone. Table~\ref{tab:complaints} summarizes the 18-year structural shift.
+A crucial 2025 finding directly reframes the ``antivirus'' question: roughly \textbf{85\% (\$17.7B of \$20.877B)} of reported IC3 losses stemmed from \textbf{cyber-enabled fraud and social engineering} rather than direct technical exploits alone. Equally important for economic modeling, the \textbf{FTC Consumer Sentinel Network}~\cite{ftc2025sentinel,ftc2026sentinel} recorded \textbf{\$12.5B (2024)} $\to$ \textbf{\$15.8--15.9B (2025; $\approx$3M reports)} in consumer fraud losses (imposter scams $>$1M reports / \$3.5B; investment \$7.9B), with an overall \textbf{median loss of only \$414} in 2025 (\$497--\$498 in 2024)---nearly \textbf{50$\times$ smaller} than the IC3 \emph{mean} of $\approx$\$20,702, demonstrating extreme right-tail skew from BEC and crypto-investment outliers. Table~\ref{tab:complaints} summarizes the 18-year structural shift.
 
 \begin{table}[!ht]
 \centering
@@ -158,12 +158,12 @@ Global piracy site traffic tracked by \textbf{MUSO} totaled \textbf{229.4B visit
 \toprule
 \textbf{Piracy Sector} & \textbf{Entry Mechanism} & \textbf{Typical Payloads} & \textbf{Evidence / Window} \\
 \midrule
-Software cracks, keygens \& patchers & Users run privileged \texttt{.exe}/patch files directly & Infostealers, miners, ransomware, backdoors & \textbf{Highest} (AV consensus; exact sample \% check pending) \\
-Pirated games, repacks \& mods & Custom installers, trainers, tampered DLLs, LOLBins & Gaming stealers (Steam, Epic, Discord), droppers & \textbf{Very high} (Kaspersky: $>$19M attempts, Apr 2024--Mar 2025) \\
+Software cracks, keygens \& pirated installers & Users run privileged \texttt{.exe}/patch files directly & Trojans, infostealers, adware, miners & \textbf{Highest} (Iqbal et al.~\cite{iqbal2024pirated}, $N=750$: \textbf{35\% Trojans, 34\% adware}) \\
+Pirated games, repacks \& cheat videos & Custom installers, trainers, YouTube guides, LOLBins & Gaming stealers (Steam, Epic, Discord), droppers & \textbf{Very high} (Kaspersky: $>$19M attempts, Apr 2024--Mar 2025; \emph{MalTube}~\cite{yamagishi2024maltube}) \\
 Movies, TV \& streaming sites & Malicious ads, fake codecs, drive-by downloads & Adware, browser hijackers, initial droppers & \textbf{Moderate--high} (DCA/RiskIQ \emph{Digital Bait}~\cite{dca2015digitalbait}: $\approx$30--33\%, 28$\times$ mainstream) \\
 \bottomrule
 \end{tabular}
-\caption{Malware exposure across major piracy sectors. Note that DCA/RiskIQ's \emph{Digital Bait} dates from late 2015 (follow-up \emph{Dangerous Partners}, July 2016) and serves as a landmark historical baseline.}
+\caption{Malware exposure across major piracy sectors. Iqbal et al.~\cite{iqbal2024pirated} scanned 750 pirated samples across 8 Southeast Asian countries using 7 AV engines; Yamagishi et al.~\cite{yamagishi2024maltube} document how user guilt suppresses victim reporting (\emph{MalTube}/\emph{VIPER}); DCA/RiskIQ's \emph{Digital Bait} dates from late 2015.}
 \label{tab:piracy}
 \end{table}
 
@@ -174,23 +174,24 @@ Movies, TV \& streaming sites & Malicious ads, fake codecs, drive-by downloads &
   \item \textbf{Dataset Scale \& Shift Toward Exploits and Identity:} The 2025 DBIR covered \textbf{12,195 confirmed breaches} (22,000+ incidents, \textbf{139 countries}); the 2026 DBIR scaled to \textbf{22,000+ breaches} (31,000+ incidents, \textbf{145 countries}). In 2026 DBIR, malware appeared in \textbf{63\%} of breaches, ransomware rose from \textbf{44\% (2025) to 48\% (2026)} (69\% refused to pay), \textbf{73\%} of ransomware victims had a prior infostealer/credential leak within one year (\textbf{50\%} within 95 days), and \textbf{46\%} of compromised systems holding corporate logins were unmanaged/personal PCs (vs.\ 30\% enterprise, 2025 DBIR).
   \item \textbf{IBM X-Force Progression (2025 $\to$ 2026~\cite{ibm2025xforce,ibm2026xforce}):} In 2025, phishing delivering infostealers jumped \textbf{$+$84\% YoY} and valid-account misuse tied for top initial vector ($\approx$\textbf{30\%}). In 2026, \textbf{vulnerability exploitation reached 40\%} (overtaking phishing as \#1 for the first time), public-facing application attacks rose \textbf{$+$44\%}, and infostealers exposed \textbf{$>$300,000 ChatGPT credentials} on dark-web marketplaces.
   \item \textbf{Infostealer Economics \& Lumma Takedown:} MaaS rentals run \textbf{\$250--\$1,000+/mo} for Lumma Stealer (source $\approx$\$20k), \textbf{\$100--\$150/mo} for RedLine (Operation Magnus), and \textbf{\$100--\$250+/mo} for Vidar; individual stealer logs (cookies bypassing MFA~\cite{ortiz2025cookie}, passwords, wallets) sell for \textbf{\$1--\$100+}. In May 2025, Microsoft DCU, DOJ/FBI, Europol, and Japan's JC3 dismantled Lumma, seizing $\approx$\textbf{2,300 C2 domains} after tracking \textbf{394,000+ infected Windows PCs in two months} (Mar~16--May~16, 2025).
+  \item \textbf{Post-Lumma Stealers, App-Bound Encryption \& MFA Limits:} Google Chrome~127 introduced \textbf{App-Bound Encryption (ABE)} (\texttt{v20\_master\_key}) in mid-2024 to block basic DPAPI cookie theft. By 2025--2026, families including LummaC2, StealC, Vidar, Rhadamanthys, and newer strains (e.g., \emph{VoidStealer}) bypassed ABE via headless \texttt{--remote-debugging-port}, path canonicalization (\texttt{CVE-2025-34092}), and hardware-breakpoint memory scraping, often delivered via \textbf{ClickFix} fake-CAPTCHA lures instructing users to paste PowerShell commands directly. Consequently, while legacy MFA blocks $>$99.9\% of \emph{automated bulk password attacks}, it does \textbf{not} defeat live session-cookie replay or AiTM reverse proxies---origin-bound \textbf{FIDO2/passkeys} close the AiTM gap, whereas local infostealers require endpoint integrity.
   \item \textbf{Ransomware Payouts $\neq$ Attacks (Chainalysis~\cite{chainalysis2026}):} On-chain ransomware payments peaked at \textbf{\$1.1--1.25B in 2023} (driven by Cl0p's \textbf{MOVEit Transfer} extortion-only campaign, $>$\$100M alone), dipped to $\approx$\textbf{\$892M in 2024} (LockBit/ALPHV disruptions), and eased further to $\approx$\textbf{\$820M in 2025 ($-$8\% YoY)} even as claimed attacks climbed.
 \end{itemize}
 
 % ============================================================================
 \section{Dwell Time, AV Benchmarks, Shared Engines, Pricing \& AI Triage}
 \begin{itemize}
-  \item \textbf{Dwell Time \& Threat Volume:} Mandiant \emph{M-Trends} median dwell time rose from \textbf{10 days (2024)} to \textbf{11 (2025)} and \textbf{14 (2026)}---versus \textbf{55 days} on my personal laptop ($\approx$3.9$\times$). IBM/Ponemon average breach cost was \textbf{\$4.88M (2024)} / \textbf{\$4.44M (2025; India $\approx$263 days)}. AV-TEST logs \textbf{450,000+ new samples/day} ($\approx$1.38--1.62B+ cumulative depending on core-malware vs.\ PUA scope).
-  \item \textbf{AV-Comparatives 2026 ($n=400$ per vendor) \& Engine Sharing:} Table~\ref{tab:avc} lists all 20 rostered Feb--May 2026 products (7 \texttt{ADVANCED+}) and Jul--Oct 2026 updates (9 \texttt{ADVANCED+}). Crucially for modeling, several brands share detection engines: \textbf{Gen Digital} (Avast, AVG, Norton---identical scores in both cycles), \textbf{Bitdefender} (Bitdefender, G DATA, Total Defense, VIPRE), and \textbf{Avira} (F-Secure, Fortect, TotalAV). Multi-AV literature confirms that correlated engines and delayed signatures break naive independence assumptions~\cite{botacin2020antiviruses,zhu2020label,marchetto2026delay}.
+  \item \textbf{Dwell Time \& Threat Volume:} Mandiant \emph{M-Trends} median dwell time rose from \textbf{10 days (2024)} to \textbf{11 (2025)} and \textbf{14 (2026)}---versus \textbf{55 days} on my personal laptop ($\approx$3.9$\times$). IBM/Ponemon average breach cost was \textbf{\$4.88M (2024)} / \textbf{\$4.44M (2025; India $\approx$263 days)}. AV-TEST cumulative samples grew from $\approx$172M (2013) and 243--265M (2014) to $\approx$500M (2015), $>$1B (2021), $\approx$1.4--1.56B (2025), and \textbf{1.62--1.63B+ live (2026; 450k--560k new/day)}.
+  \item \textbf{AV-Comparatives 2026 ($n=400$ per vendor) \& Engine Sharing:} Table~\ref{tab:avc} lists all 20 rostered Feb--May 2026 products (7 \texttt{ADVANCED+}) and Jul--Oct 2026 updates (9 \texttt{ADVANCED+}, including Kaspersky at \textbf{99.5\%}, 398/400). Crucially for modeling, several brands share detection engines: \textbf{Gen Digital} (Avast, AVG, Norton---identical scores in both cycles), \textbf{Bitdefender} (Bitdefender, G DATA, Total Defense, VIPRE), and \textbf{Avira} (F-Secure, Fortect, TotalAV). Multi-AV literature confirms that correlated engines and delayed signatures break naive independence assumptions~\cite{botacin2020antiviruses,zhu2020label,marchetto2026delay}.
   \item \textbf{Consumer AV Pricing (2026 Market Input $C_{\text{AV}}$):} Table~\ref{tab:pricing} records regional India pricing (often 4--8$\times$ cheaper!) alongside US MSRP/promos.
-  \item \textbf{AI Incident Response Reliability:} LLMs aid code dissection (\emph{CHASE}~\cite{toda2026chase}), behavioral detection (\emph{Trident}~\cite{saul2026trident}), and log comprehension (\emph{MaLAware}~\cite{saha2025malaware}), yet struggle on fine-grained attack chains (\emph{MalEval}~\cite{zheng2025maleval}). In \textbf{Kramer et al.\ (USENIX SOUPS 2025~\cite{kramer2025soups}; $N=18$ analysts, 50 real-world incidents)}, standalone LLMs showed \textbf{35\% critical omissions} and \textbf{42\% factual inaccuracies}, whereas collaborative human-in-the-loop use reduced effort. Addington (\emph{Agent-Lock}, NDSS WOSOC 2026~\cite{agentlock2026ndss}) proposes neurosymbolic guardrails, and NIST SP~800-61r3~\cite{nist80061r3} frames rebuild-vs.-clean decisions via risk tolerance.
+  \item \textbf{AI Malware \& Incident Response Benchmarks:} Recent hybrid systems sharply reduce false alarms---Table~\ref{tab:ai-bench} compiles exact metrics from \emph{Trident}~\cite{saul2026trident} (53$\times$ lower FPR than behavioral rules alone on BODMAS), \emph{CHASE}~\cite{toda2026chase}, and \emph{MaLAware}~\cite{saha2025malaware}. Yet fine-grained auditing remains hard (\emph{MalEval}~\cite{zheng2025maleval}), and in \textbf{Kramer et al.\ (USENIX SOUPS 2025~\cite{kramer2025soups}; $N=18$ analysts, 50 real-world incidents)}, standalone LLMs showed \textbf{35\% critical omissions} and \textbf{42\% factual inaccuracies}, whereas collaborative human-in-the-loop use reduced effort. Addington (\emph{Agent-Lock}, NDSS WOSOC 2026~\cite{agentlock2026ndss}) proposes neurosymbolic guardrails, and NIST SP~800-61r3~\cite{nist80061r3} frames rebuild-vs.-clean decisions via risk tolerance.
 \end{itemize}
 
 \begin{table}[!ht]
 \centering
 \scriptsize
 \setlength{\tabcolsep}{3.6pt}
-\begin{tabular}{p{3.0cm}p{1.9cm}rrr p{1.15cm} p{1.75cm} p{2.05cm}}
+\begin{tabular}{p{2.65cm}p{1.85cm}rrr p{1.45cm} p{1.7cm} p{1.95cm}}
 \toprule
 \textbf{Vendor} & \textbf{Cycle} & \textbf{Blocked} & \textbf{Missed} & \textbf{Rate} & \textbf{FP} & \textbf{Award} & \textbf{Engine Family} \\
 \midrule
@@ -212,9 +213,10 @@ Fortect / Total Defense & Feb--May 2026 & --- & --- & --- & --- & --- & Avira / 
 Sophos & Feb--May 2026 & --- & --- & --- & 4 & --- & Sophos \\
 \midrule
 Avast / AVG / Norton & Jul--Oct 2026 & 400 & 0 & 100.0\% & --- & ADVANCED+ & Gen Digital \\
+Kaspersky & Jul--Oct 2026 & 398 & 2 & 99.5\% & --- & ADVANCED+ & Kaspersky \\
 Bitdefender & Jul--Oct 2026 & 396 & 4 & 99.0\% & 1 & ADVANCED+ & Bitdefender \\
 \textbf{Microsoft Defender} & \textbf{Jul--Oct 2026} & \textbf{389} & \textbf{11} & \textbf{97.3\%} & \textbf{28*} & \textbf{STANDARD} & \textbf{Microsoft} \\
-ESET / F-Sec. / Kasp. / McAfee / TotDef & Jul--Oct 2026 & --- & --- & --- & --- & ADVANCED+ & Respective \\
+ESET / F-Sec. / McAfee / TotDef & Jul--Oct 2026 & --- & --- & --- & --- & ADVANCED+ & Respective \\
 \bottomrule
 \end{tabular}
 \caption{AV-Comparatives 2026 summary with shared engine families~\cite{avc2026febmay,avc2026juloct} (dashes indicate cells pending extraction from official PDFs; *28 FP confirmed via \texttt{microsoft.com} summary, flagging ExpressSupport's conflicting 0 FP claim).}
@@ -240,6 +242,28 @@ ESET Home Security & 1--3 & \$49.99--\$179.99 & \textsf{INR} 999--5,390 ($\appro
 \label{tab:pricing}
 \end{table}
 
+\begin{table}[!ht]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{p{4.3cm}p{3.0cm}ccc}
+\toprule
+\textbf{Method / Paper} & \textbf{Dataset} & \textbf{Recall} & \textbf{F1 / Secondary} & \textbf{FPR / Precision} \\
+\midrule
+Behavioral rules alone~\cite{saul2026trident} & BODMAS & 0.942 & F1 = 0.964 & FPR = 0.0160 \\
+Behavioral rules + LLM~\cite{saul2026trident} & BODMAS & 0.936 & F1 = 0.966 & FPR = 0.0024 \\
+Static GBDT~\cite{saul2026trident} & BODMAS & 0.936 & F1 = 0.966 & FPR = 0.0010 \\
+GBDT (monthly updates)~\cite{saul2026trident} & BODMAS & 0.958 & F1 = 0.978 & FPR = 0.0008 \\
+\textbf{Trident (LLM + Behavioral)}~\cite{saul2026trident} & BODMAS & \textbf{0.964} & \textbf{F1 = 0.982} & \textbf{FPR = 0.0003} \\
+\textbf{CHASE}~\cite{toda2026chase} & 3,000 PyPI pkgs & \textbf{0.984} & 4.5\,min median & \textbf{FPR = 0.0008} \\
+MaLAware (Qwen2.5-7B)~\cite{saha2025malaware} & 133 malware & ROUGE-1 0.388 & BERT-F1 0.636 & Prec.\ 0.631 \\
+MaLAware (Mistral-7B)~\cite{saha2025malaware} & 133 malware & ROUGE-2 0.095 & ROUGE-L 0.200 & Distinct-2 0.770 \\
+\bottomrule
+\end{tabular}
+\caption{Quantitative 2025--2026 AI malware detection and comprehension benchmarks (\texttt{data/consumer\_loss\_and\_ai\_benchmarks\_2026.csv}).}
+\label{tab:ai-bench}
+\end{table}
+
 % ============================================================================
 \section{Baseline Mathematical Modeling Framework}\label{sec:math-baseline}
 This section fixes the formal baseline structure \emph{without} premature simulation outputs. Every model explicitly separates \textbf{observed CSV inputs} from \textbf{latent parameters} to be chosen, bounded, or varied collaboratively (full study track in \texttt{MODEL\_BASELINE.md}).
@@ -249,7 +273,7 @@ On a probability space $(\Omega,\mathcal{F},\mathbb{P})$, let $E\in\{0,1\}$ indi
 \begin{equation}
   \Omega_{\text{inf}} = \Omega_U \sqcup \Omega_K,
 \end{equation}
-where $\Omega_U$ represents user-mode observable artifacts (\texttt{AppData}, scheduled tasks; fraction $c=\mathbb{P}(\Omega_U\mid H_1)$) and $\Omega_K$ represents opaque or elevated artifacts (admin exclusions, kernel hooks, encrypted blobs; fraction $1-c$). Reported crime counts satisfy $Y_{\text{rep}}=\mathbf{1}_{\text{reported}}\cdot Y_{\text{true}}$, preventing direct equation of IC3/NCRB counts with true incidence.
+where $\Omega_U$ represents user-mode observable artifacts (\texttt{AppData}, scheduled tasks; fraction $c=\mathbb{P}(\Omega_U\mid H_1)$) and $\Omega_K$ represents opaque or elevated artifacts (admin exclusions, kernel hooks, encrypted blobs; fraction $1-c$). Reported crime counts satisfy $Y_{\text{rep}}=\mathbf{1}_{\text{reported}}\cdot Y_{\text{true}}$, preventing direct equation of IC3/NCRB counts with true incidence (reinforced by Yamagishi et al.~\cite{yamagishi2024maltube}, who show user guilt suppresses piracy-malware reporting).
 
 \subsection{Level 1: Exact Binomial CIs, Paired McNemar Bounds, and Power}
 Modeling $K_j\sim\operatorname{Binomial}(n,p_j)$ with $n=400$ and $\hat{p}_j=K_j/n$:
@@ -299,6 +323,7 @@ With annual risky exposures $\lambda_E$, protection gain $\Delta p=p_{\text{paid
 \begin{equation}
   L \;>\; L^* \;=\; \frac{C_{\text{AV}}}{\lambda_E\cdot\Delta p}.
 \end{equation}
+Because FTC's 2025 median loss (\$414~\cite{ftc2026sentinel}) sits nearly 50$\times$ below IC3's 2025 mean (\$20,702), evaluating $L^*$ against \emph{both} measures prevents outlier-driven distortion.
 More generally, under Gordon and Loeb~\cite{gordon2002economics}, minimizing $z+S(z,v)L$ yields $z^*(v)\le \frac{1}{e}vL\approx 0.368\,vL$ for broad classes of breach-probability functions $S(z,v)$ (to be proved explicitly as an analytical exercise in our modeling stage).
 
 \subsection{Level 6: Markov Chain, Optimal Stopping, and Stretch Game}
