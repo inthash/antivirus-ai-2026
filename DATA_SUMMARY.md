@@ -1,6 +1,6 @@
 # Empirical Data Summary (2008–2026)
 
-Pure empirical summary of **all 10 raw datasets** in `data/`—no fabricated outputs or unapproved simulation numbers. For the baseline mathematical framework (equations, assumptions, and study track to build collaboratively), see [MODEL_BASELINE.md](MODEL_BASELINE.md).
+Pure empirical summary of **all 11 raw datasets** in `data/`—no fabricated outputs or unapproved simulation numbers. For the baseline mathematical framework (equations, assumptions, and study track to build collaboratively), see [MODEL_BASELINE.md](MODEL_BASELINE.md).
 
 ---
 
@@ -158,6 +158,43 @@ File: `data/consumer_av_pricing_2026.csv`
 - Evaluated **`N = 18` security analysts** across **`50` real-world security incidents**.
 - Standalone LLM mode: **35%** omitted critical details; **42%** injected factual inaccuracies.
 - Collaborative human-in-the-loop mode: reduced analyst effort while improving summary readability and consistency.
+
+---
+
+| **AV-Comparatives Jul–Oct 2026:** Kaspersky | **398/400 (99.5%)** | `ADVANCED+` | Exact FP pending PDF |
+| **FTC Consumer Sentinel (2024 → 2025)** | $12.5B (med. **$497–$498**) | **$15.8–15.9B** (med. **$414**) | **~50× skew** vs. IC3 mean ($20,702)! |
+
+---
+
+## 10. New Deep-Dive Benchmarks (`data/consumer_loss_and_ai_benchmarks_2026.csv`)
+
+### A. Consumer Loss Skewness (FTC vs. FBI IC3)
+- **FTC Consumer Sentinel 2025:** ~3M fraud reports, **`$15.8–$15.9B`** total (imposter `>1M` reports / `$3.5B`; investment `$7.9B`), overall **median loss `$414`** (down from `$497–$498` in 2024; 2024 investment median `>$9,196`).
+- **Statistical impact:** IC3's **mean** (`$20,702`) is **~50× larger** than FTC's **median** (`$414`), proving a heavy right tail—Level 5 economic modeling *must* separate median individual losses from extreme BEC/investment outliers!
+
+### B. Peer-Reviewed Piracy Samples & Reporting Bias
+- **Iqbal, Aman, Rejendran & Sikdar (2024, *IEEE OJCS*):** **`N = 750` pirated software samples** across 8 Southeast Asian countries (HDDs/DVDs/P2P, 7 AV engines) → **`35%` Trojans**, **`34%` adware**; frequently weakened firewall and UAC settings.
+- **Yamagishi, Fujii & Mori (2024, arXiv:2407.16132 — *MalTube / VIPER*):** Cracked software & game-cheat YouTube guides exploit user guilt, suppressing victim reporting (empirically backing the censoring factor $\mathbf{1}_{\text{reported}}$ in Level 0!).
+
+### C. Quantitative AI-for-Malware Benchmarks (Replacing Qualitative Claims)
+| System / Paper | Dataset | Recall | F1 / Other | FPR |
+| :--- | :--- | :---: | :---: | :---: |
+| Behavioral rules alone (*Trident* Table 1) | BODMAS | 0.942 | F1 = 0.964 | **0.0160** |
+| Behavioral rules + LLM (*Trident* Table 1) | BODMAS | 0.936 | F1 = 0.966 | 0.0024 |
+| Static GBDT (*Trident* Table 1) | BODMAS | 0.936 | F1 = 0.966 | 0.0010 |
+| GBDT w/ monthly updates (*Trident* Table 1) | BODMAS | 0.958 | F1 = 0.978 | 0.0008 |
+| **Trident (LLM + Behavioral, arXiv:2605.00297)** | BODMAS | **0.964** | **F1 = 0.982** | **0.0003** *(53× lower!)* |
+| **CHASE (arXiv:2601.06838)** | 3,000 PyPI pkgs (500 mal / 2,500 ben) | **0.984** | Median 4.5 min/pkg | **0.0008** |
+| **MaLAware Qwen2.5-7B (arXiv:2504.01145)** | 133 malware samples | ROUGE-1 0.3876 | BERTScore F1 0.6359 | Prec 0.6305 |
+| **MaLAware Mistral-7B (arXiv:2504.01145)** | 133 malware samples | ROUGE-2 0.0952 | ROUGE-L 0.1995 | Distinct-2 0.7697 |
+
+### D. Post-Lumma Cookie Theft, App-Bound Encryption & MFA Limits
+- **Chrome App-Bound Encryption (ABE) arms race (2024–2026):** Introduced in Chrome 127 (`v20_master_key`), bypassed by LummaC2, StealC, Vidar, Meduza, Rhadamanthys, and 2026 strains (e.g., *VoidStealer*) via headless `--remote-debugging-port`, path canonicalization (**`CVE-2025-34092`**), and hardware-breakpoint debugger memory scraping.
+- **ClickFix (2025–2026):** Fake CAPTCHA / error popups trick users into pasting PowerShell commands directly into Windows Run/Terminal, bypassing browser download checks.
+- **Legacy MFA vs. FIDO2 / Passkeys:** Microsoft/Google report legacy MFA blocks `>99.9%` of *automated bulk password attacks*, **not** stolen session cookies or real-time AiTM proxies—origin-bound **FIDO2 / passkeys** close the AiTM gap, while local infostealer token replay requires endpoint integrity.
+
+### E. AV-TEST Updated Year-by-Year Landmarks
+- `2013: ~172M` → `2014: 243–265M` → `2015: 452–500M` (`143.9M` new) → `2018: 105M+` new → `2019: 114.3M` new → `2021: crossed 1B` (`~150M` new) → `2023: 100M+` new (`~1.2–1.3B`) → `2025: ~1.4–1.56B` (Windows ~1B) → **`2026 live: 1.62–1.63B+`** (`450k–560k/day`).
 
 ---
 
