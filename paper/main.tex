@@ -31,7 +31,7 @@ a 2026 Case Study, and a Baseline Mathematical Framework (2008--2026)}
 \section{Conflict of Interest and Why I Started This Project}
 This research did not start as an academic assignment. It started with a real incident on my own laptop.
 
-On \textbf{October 29, 2026}, I downloaded a pirated game through a web browser. That download planted malicious \textbf{MSBuild trojan loader} folders inside \texttt{AppData}, disguised as ordinary C\# software projects (\path{WebCache\NuGetFrameworks}, \path{Notifications\Antlr3Runtime}, \path{Protect\Antlr3Runtime}, and \path{Renesas\USB3 Runtime}; a fifth referenced folder, \path{INetCache\Antlr3Runtime}, was already gone when inspected later). The folders carried obfuscated \texttt{build.cmd} scripts, hash-mismatched 252\,KB copies of \texttt{MSBuild.exe} with a tampered Microsoft signature, and 17.2--19.4\,MB opaque \texttt{Resources.resx} blobs. Two logon scheduled tasks impersonating Windows system names (\path{\SearchHost} and \path{\spoolsv}) ran \texttt{build.cmd} at startup, flashing a \texttt{cmd.exe} window every time the PC booted.
+On \textbf{October 29, 2026}, I downloaded a pirated game through a web browser. That download planted malicious \textbf{MSBuild trojan loader} folders inside \texttt{AppData}, disguised as ordinary C\# software projects (\texttt{WebCache\textbackslash NuGetFrameworks}, \texttt{Notifications\textbackslash Antlr3Runtime}, \texttt{Protect\textbackslash Antlr3Runtime}, and \texttt{Renesas\textbackslash USB3 Runtime}; a fifth referenced folder, \texttt{INetCache\textbackslash Antlr3Runtime}, was already gone when inspected later). The folders carried obfuscated \texttt{build.cmd} scripts, hash-mismatched 252\,KB copies of \texttt{MSBuild.exe} with a tampered Microsoft signature, and 17.2--19.4\,MB opaque \texttt{Resources.resx} blobs. Two logon scheduled tasks impersonating Windows system names (\path{\SearchHost} and \path{\spoolsv}) ran \texttt{build.cmd} at startup, flashing a \texttt{cmd.exe} window every time the PC booted.
 
 Over the following weeks, suspicious activity led to the compromise of three of my personal accounts: \textbf{Gmail, Spotify, and Steam}. Separately, Microsoft Defender had flagged \path{D:\Games\utweb_installer.exe} (\path{PUABundler:Win32/uTorrent_BundleInstaller}) on November 15, 2026.
 
@@ -188,8 +188,9 @@ Movies, TV \& streaming sites & Malicious ads, fake codecs, drive-by downloads &
 
 \begin{table}[!ht]
 \centering
-\footnotesize
-\begin{tabular}{llrrrrll}
+\scriptsize
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{p{3.0cm}p{1.9cm}rrr p{1.15cm} p{1.75cm} p{2.05cm}}
 \toprule
 \textbf{Vendor} & \textbf{Cycle} & \textbf{Blocked} & \textbf{Missed} & \textbf{Rate} & \textbf{FP} & \textbf{Award} & \textbf{Engine Family} \\
 \midrule
@@ -222,7 +223,8 @@ ESET / F-Sec. / Kasp. / McAfee / TotDef & Jul--Oct 2026 & --- & --- & --- & --- 
 
 \begin{table}[!ht]
 \centering
-\footnotesize
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
 \begin{tabular}{llcc}
 \toprule
 \textbf{Vendor / Suite} & \textbf{Devices} & \textbf{US Annual (USD)} & \textbf{India Annual (INR / USD eq.)} \\
@@ -305,12 +307,12 @@ On state space $\mathcal{S}=\{\text{Clean},\,\text{Staged}_U,\,\text{Staged}_K,\
 % ============================================================================
 \section{Open Verification Gaps and Next Collaborative Steps}
 All open tasks are mirrored in \texttt{TASKS.md} and GitHub Issues on \path{inthash/antivirus-ai-2026}:
-\begin{enumerate}
+\begin{itemize}
   \item \textbf{Official AV-Comparatives PDFs:} Fill missing blocked/FP cells for Feb--May (Fortect, Sophos, Total Defense, and dashes) and remaining 15 Jul--Oct vendors; confirm Defender's Jul--Oct 28 FP directly in the PDF.
   \item \textbf{Primary-PDF checks:} AV-TEST December snapshots (reconciling core vs.\ PUA scope), FBI IC3 2025 PDF rank order for India vs.\ Japan (5,879 vs.\ 5,764), Kaspersky annual bulletin year, Verizon DBIR footnotes, and full-year 2026 IC3/ITRC reports (early 2027).
   \item \textbf{Local PC unknowns ($N=1$):} Check admin-only Defender exclusions, verify \path{109.94.209.70} in \texttt{hosts}, and document MFA/token rotation and OS wipe decision.
-  \item \textbf{Collaborative Python build (Sessions 1--6):} Implement \path{level1_av_stats.py} through \path{level6_optimal_stop.py} step-by-step together, inserting verified figures and tables into this draft only after each equation and parameter range is reviewed.
-\end{enumerate}
+  \item \textbf{Collaborative Python build (Sessions 1--6):} Implement \texttt{level1\_av\_stats.py} through \texttt{level6\_optimal\_stop.py} step-by-step together, inserting verified figures and tables into this draft only after each equation and parameter range is reviewed.
+\end{itemize}
 
 \bibliographystyle{plain}
 \bibliography{references}
