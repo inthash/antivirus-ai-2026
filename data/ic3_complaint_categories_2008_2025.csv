@@ -10,9 +10,14 @@ year,rank_or_type,category,complaints,share_pct,losses_usd_million,source,notes
 2024,by_volume,Investment fraud,47919,5.6,6570.0,FBI IC3 2024 Annual Report,#5 by volume; #1 by loss
 2024,by_loss,Business Email Compromise (BEC),,,2770.0,FBI IC3 2024 Annual Report,#2 by loss
 2024,by_loss,Tech support scams,,,1460.0,FBI IC3 2024 Annual Report,#3 by loss
+2025,by_volume,Phishing / spoofing,191561,19.0,215.84,FBI IC3 2025 Annual Report,#1 by volume (1008597 total); direct reported loss $215,843,126
+2025,by_volume,Extortion,89129,8.8,122.50,FBI IC3 2025 Annual Report,#2 by volume; reported loss $122.5M
+2025,by_volume,Personal data breach,67456,6.7,1314.92,FBI IC3 2025 Annual Report,#3 by volume; reported loss $1,314,923,988
 2025,by_loss,Investment fraud,,,8650.0,FBI IC3 2025 Annual Report,#1 by loss (nearly half of scam losses)
 2025,by_loss,Business Email Compromise (BEC),,,3050.0,FBI IC3 2025 Annual Report,#2 by loss
 2025,by_loss,Tech support scams,,,2130.0,FBI IC3 2025 Annual Report,#3 by loss
+2025,by_loss,Ransomware (direct extortion only),,,32.32,FBI IC3 2025 Annual Report,$32,320,105 direct ransom reported; excludes downtime/remediation/hardware
+2025,aggregate,Cyber-enabled fraud (aggregate),,85.0,17700.0,FBI IC3 2025 Annual Report,~85% ($17.7B of $20.877B) traced to social engineering/fraud vs technical exploits
 2025,special_tag,Cryptocurrency nexus,181565,18.0,11300.0,FBI IC3 2025 Annual Report,Dominant payment rail (1008597 total complaints)
 2025,special_tag,AI-related scams (first year tracked),22364,2.2,893.0,FBI IC3 2025 Annual Report,Deepfakes / voice cloning / synthetic media
 2025,demographic,Age 60+ complainants,201000+,20.0+,7700.0,FBI IC3 2025 Annual Report,Up from ~$4.8B in 2024
