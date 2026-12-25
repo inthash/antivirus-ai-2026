@@ -1,0 +1,13 @@
+category,model_or_metric,year_or_dataset,value_or_recall,f1_or_secondary,fpr_or_median,unit_or_scope,source,notes
+Consumer Loss Skew,FTC Consumer Sentinel total fraud,2024,12.5,billion_USD,497-498,USD_median_per_report,FTC Consumer Sentinel (2024),25% increase vs 2023; imposter $2.95B; investment $5.7B (median >$9196)
+Consumer Loss Skew,FTC Consumer Sentinel total fraud,2025,15.8-15.9,billion_USD,414,USD_median_per_report,FTC Consumer Sentinel (2025),~3M fraud reports; imposter >1M reports/$3.5B; investment $7.9B
+Consumer Loss Skew,FBI IC3 vs FTC skewness comparison,2025,20702,IC3_mean_USD,414,FTC_median_USD,Derived from IC3 & FTC 2025,~50x mean-to-median gap proves heavy right tail (BEC/crypto outliers)
+Auth Defense Efficacy,Legacy MFA vs automated password attacks,2019-2026,>99.9,percent_blocked,vulnerable_to_AiTM_cookies,automated_bulk_attacks,Microsoft / Google summaries,Does NOT stop stolen session cookies or real-time AiTM proxies; FIDO2/passkeys bind to origin
+AI Malware Benchmark,Behavioral rules alone,BODMAS (Trident Table 1),0.942,0.964,0.0160,Recall / F1 / FPR,Saul et al. (arXiv:2605.00297),High FPR baseline (drives Axelsson base-rate fallacy)
+AI Malware Benchmark,Behavioral rules + LLM,BODMAS (Trident Table 1),0.936,0.966,0.0024,Recall / F1 / FPR,Saul et al. (arXiv:2605.00297),6.7x lower FPR vs behavioral rules alone
+AI Malware Benchmark,Static GBDT classifier,BODMAS (Trident Table 1),0.936,0.966,0.0010,Recall / F1 / FPR,Saul et al. (arXiv:2605.00297),Static ML baseline
+AI Malware Benchmark,GBDT with monthly updates,BODMAS (Trident Table 1),0.958,0.978,0.0008,Recall / F1 / FPR,Saul et al. (arXiv:2605.00297),Updated ML baseline
+AI Malware Benchmark,Trident (LLM + Behavioral),BODMAS (Trident Table 1),0.964,0.982,0.0003,Recall / F1 / FPR,Saul et al. (arXiv:2605.00297),53x lower FPR than behavioral rules alone
+AI Malware Benchmark,CHASE multi-agent PyPI screening,3000 packages (500 mal / 2500 ben),0.984,4.5_min_median,0.0008,Recall / time / FPR,Toda & Mori (arXiv:2601.06838),Strong precision for static/agentic code dissection
+AI Malware Benchmark,MaLAware (Qwen2.5-7B-Instruct),133 malware samples,0.3876,0.6359,0.6305,ROUGE-1 / BERTScore F1 / Prec,Saha et al. (arXiv:2504.01145),Best overall among 5 open-source 7-8B LLMs
+AI Malware Benchmark,MaLAware (Mistral-7B-Instruct-v0.3),133 malware samples,0.0952,0.1995,0.7697,ROUGE-2 / ROUGE-L / Distinct-2,Saha et al. (arXiv:2504.01145),Strongest readability/structure among 5 tested LLMs
