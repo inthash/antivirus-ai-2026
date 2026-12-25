@@ -82,7 +82,7 @@ By Bayes' theorem, after $k$ clean user-mode checks $C_k$:
 $$\mathbb{P}(H_1 \mid C_k) = \frac{\pi_0 \big(c\beta^k + (1 - c)\big)}{\pi_0 \big(c\beta^k + (1 - c)\big) + (1 - \pi_0)} \;\xrightarrow{k \to \infty}\; \frac{\pi_0(1 - c)}{\pi_0(1 - c) + (1 - \pi_0)} > 0.$$
 *(Theorem idea: Even infinitely many clean user-mode AI/AV scans CANNOT drive compromise probability to zero whenever $1 - c > 0$!)*
 
-**Data binding:** Empirical `false_positives` in `av_comparatives_2026.csv`; Kramer et al. (2025) `35%` omissions / `42%` inaccuracies motivate nonzero $\beta$ and noisy alerts; unknowns to vary: $q, \pi_0, c, \beta$.  
+**Data binding:** Empirical `false_positives` in `av_comparatives_2026.csv`; **real measured FPRs from `consumer_loss_and_ai_benchmarks_2026.csv`** (*Trident* `0.0003` vs. behavioral rules `0.0160` — **53× drop!**; *CHASE* `0.0008`); Kramer et al. (2025) `35%` omissions / `42%` inaccuracies motivate nonzero $\beta$ and noisy alerts; unknowns to vary: $q, \pi_0, c, \beta$.  
 **What to learn & use:** Bayes' rule, odds form (posterior odds = prior odds × likelihood ratio), monotone limits. Python: `numpy` vectorized grids + `matplotlib` sensitivity heatmaps.
 
 ---
@@ -127,7 +127,7 @@ Minimize total expected cost $C(z) = z + S(z, v) \cdot L$, where $v \in [0, 1]$ 
 $$z^*(v) \le \frac{1}{e}\,v\,L \approx 0.368\,v\,L.$$
 *(Math major exercise: differentiate $C(z)$, check convexity $C''(z) > 0$, solve FOC for $z^*(v)$, and prove the global bound $\sup_{v,\alpha} \frac{z^*(v)}{vL} \le \frac{1}{e}$!)*
 
-**Data binding:** `data/consumer_av_pricing_2026.csv` ($C_{\text{AV}}$), `data/historical_2008_2025_fbi_ic3_itrc.csv` (IC3 mean loss/complaint ~$20,702, note *heavy upper tail / reporting bias!*), `data/india_cybercrime_and_stealer_economics.csv` (MaaS prices & log prices `$1–$100+`).  
+**Data binding:** `data/consumer_av_pricing_2026.csv` ($C_{\text{AV}}$), **`data/consumer_loss_and_ai_benchmarks_2026.csv` (FTC 2025 median `$414` vs. IC3 2025 mean `$20,702` — a ~50× heavy-tail skew!)**, `data/india_cybercrime_and_stealer_economics.csv` (MaaS prices & log prices `$1–$100+`). *(Crucial: plug in **both** FTC median `$414` and IC3 mean `$20,702`, because heavy right tails make mean-based decisions wildly different from typical-consumer decisions!)*  
 **What to learn & use:** Single-variable & convex optimization, Lagrangians/KKT conditions, elasticity, heavy-tailed loss expectations (mean vs median!). Python: `scipy.optimize.minimize_scalar`, `numpy`.
 
 ---
