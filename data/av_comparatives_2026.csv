@@ -25,7 +25,7 @@ Norton,Norton 360,2026-07_to_2026-10,400,400,0,100.0,,ADVANCED+,Gen Digital,AV-C
 Bitdefender,Bitdefender Total Security,2026-07_to_2026-10,400,396,4,99.0,1,ADVANCED+,Bitdefender,AV-Comparatives Jul-Oct 2026
 ESET,ESET HOME Security,2026-07_to_2026-10,400,,,,ADVANCED+,ESET,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
 F-Secure,F-Secure Internet Security,2026-07_to_2026-10,400,,,,ADVANCED+,Avira,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
-Kaspersky,Kaspersky,2026-07_to_2026-10,400,,,,ADVANCED+,Kaspersky,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
+Kaspersky,Kaspersky Premium,2026-07_to_2026-10,400,398,2,99.5,,ADVANCED+,Kaspersky,AV-Comparatives Jul-Oct 2026 (398/400 via malwaretips summary; exact FP pending PDF)
 McAfee,McAfee,2026-07_to_2026-10,400,,,,ADVANCED+,McAfee,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
 Total Defense,Total Defense Essential Anti-Virus,2026-07_to_2026-10,400,,,,ADVANCED+,Bitdefender,Confirmed ADVANCED+ in Jul-Oct 2026 (exact score/FP pending PDF)
 Microsoft,Microsoft Defender Antivirus,2026-07_to_2026-10,400,389,11,97.3,28,STANDARD,Microsoft,Confirmed via microsoft.com Q&A summary: 11 missed & 28 FP (ExpressSupport conflict 0 FP flagged; verify official PDF)
