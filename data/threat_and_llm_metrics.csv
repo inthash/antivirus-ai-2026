@@ -1,11 +1,18 @@
 category,metric_name,value,unit,source_short,verification_status,notes
-LLM IR Reliability,Omission of critical details in IR summaries,35,percent,Kramer et al. (USENIX SOUPS 2025),Verified via web summary,Verify exact table/task breakdown in full PDF
-LLM IR Reliability,Factual inaccuracies injected in IR summaries,42,percent,Kramer et al. (USENIX SOUPS 2025),Verified via web summary,Verify exact table/task breakdown in full PDF
-Threat Landscape,Infostealer phishing delivery YoY increase,84,percent,IBM X-Force Threat Intelligence Index,Verify edition year in full PDF,Also reported up to 180% weekly volume surge in early tracking
-Threat Landscape,Attacks using valid accounts (approx.),33,percent,IBM X-Force Threat Intelligence Index,Verify exact figure in full PDF,Reported as "nearly 1 in 3 attacks"
-Threat Landscape,Ransomware victims with prior infostealer/cred leak (1 yr),73,percent,Verizon DBIR,Verify edition year in full PDF,Verify exact edition and sample size N
-Threat Landscape,Prior cred compromise within 95 days of ransomware,50,percent,Verizon DBIR,Verify edition year in full PDF,Median/half threshold reported at 95 days
-Threat Landscape,Compromised systems w/ corp logins that are unmanaged/BYOD,46,percent,Verizon DBIR,Verify edition year in full PDF,Enterprise-licensed devices: 30%
+LLM IR Reliability,Omission of critical details in IR summaries,35,percent,Kramer et al. (USENIX SOUPS 2025),Verified via USENIX SOUPS 2025,Evaluated w/ 18 security analysts & 50 real-world incidents; standalone mode
+LLM IR Reliability,Factual inaccuracies injected in IR summaries,42,percent,Kramer et al. (USENIX SOUPS 2025),Verified via USENIX SOUPS 2025,Evaluated w/ 18 security analysts & 50 real-world incidents; collaborative mode reduced effort
+LLM IR Study Sample,Security analysts evaluated,18,analysts,Kramer et al. (USENIX SOUPS 2025),Verified via USENIX SOUPS 2025,Across 50 real-world security incidents
+LLM IR Study Sample,Real-world incidents evaluated,50,incidents,Kramer et al. (USENIX SOUPS 2025),Verified via USENIX SOUPS 2025,Human-in-the-loop vs autonomous summarization
+Threat Landscape,Infostealer phishing delivery YoY increase,84,percent,IBM X-Force Threat Intelligence Index 2025,Verified via IBM 2025 summary,Confirmed 2025 edition year
+Threat Landscape,Attacks using valid accounts (approx.),30,percent,IBM X-Force Threat Intelligence Index 2025,Verified via IBM 2025 summary,Tied with public-facing app exploitation as top initial vector
+Threat Landscape,Vulnerability exploitation initial access share,40,percent,IBM X-Force Threat Intelligence Index 2026,Verified via IBM 2026 summary,#1 cause; overtook phishing for first time
+Threat Landscape,Public-facing app exploitation YoY increase,44,percent,IBM X-Force Threat Intelligence Index 2026,Verified via IBM 2026 summary,Driven by missing auth controls & AI-enabled vuln discovery
+Threat Landscape,ChatGPT credentials exposed by infostealers,300000+,credentials,IBM X-Force Threat Intelligence Index 2026,Verified via IBM 2026 summary,Dark web marketplaces
+Threat Landscape,DBIR 2025 dataset scope,12195,confirmed_breaches,Verizon DBIR 2025,Verified via Verizon 2025,22000+ incidents across 139 countries
+Threat Landscape,DBIR 2026 dataset scope,22000+,confirmed_breaches,Verizon DBIR 2026,Verified via SpyCloud/DBIR 2026 summary,31000+ incidents across 145 countries
+Threat Landscape,Ransomware victims with prior infostealer/cred leak (1 yr),73,percent,Verizon DBIR 2025-2026,Verified via web summary,Verify exact PDF table footnote
+Threat Landscape,Prior cred compromise within 95 days of ransomware,50,percent,Verizon DBIR 2025-2026,Verified via web summary,Median/half threshold reported at 95 days
+Threat Landscape,Compromised systems w/ corp logins that are unmanaged/BYOD,46,percent,Verizon DBIR 2025,Verified via Verizon 2025,Enterprise-licensed devices: 30%
 Dataset Scale,EMBER2024 total files,3238315,files,Joyce et al. (arXiv:2506.05074),Verified via web summary,6 formats; 2568-dim EMBERv3 features
 Dataset Scale,EMBER2024 evasive AV-bypass challenge set,6315,files,Joyce et al. (arXiv:2506.05074),Verified via web summary,Samples initially evading commercial AV
 Dataset Scale,BODMAS total timestamped PE files,134435,files,BODMAS (Yang et al. 2021),Verified via web summary,57293 malware / 77142 benign across 581 families
@@ -16,8 +23,9 @@ Case Study (Local),Malicious scheduled tasks removed,2,tasks,Local incident log 
 Case Study (Local),Malware loader directories removed,4,folders,Local incident log (Dec 24 2026),Directly measured locally,WebCache/NuGetFrameworks; Notifications & Protect Antlr3Runtime; Renesas/USB3 Runtime
 Case Study (Local),Opaque Resources.resx payload blob sizes,17.2-19.4,MB,Local incident log (Dec 23 2026),Directly measured locally,17245420 and 19387302 bytes; unencrypted content not inspected
 Case Study (Local),Accounts reported compromised by author,3,accounts,Author self-report (Dec 24 2026),Self-reported,Gmail; Spotify; Steam
-Threat Impact (Gov),FBI IC3 2025 AI-related crime complaints,22364,complaints,FBI IC3 2025 Annual Report (ic3.gov),Verified via web summary,~$893M in reported AI-related losses
-Threat Impact (Gov),FBI IC3 2024 phishing/spoofing complaints,193407,complaints,FBI IC3 2024 Annual Report (ic3.gov),Verified via web summary,Top complaint category by volume in 2024
-Piracy & Gaming Threats,Attempted attacks disguised as games/cracks/mods,>19000000,attempts/yr,Kaspersky gaming telemetry,Verify exact report year & PDF,GTA/Minecraft/Roblox/CoD lures
+Threat Impact (Gov),FBI IC3 2025 AI-related crime complaints,22364,complaints,FBI IC3 2025 Annual Report (ic3.gov),Verified via fbi.gov/ic3.gov,~$893M in reported AI-related losses
+Threat Impact (Gov),FBI IC3 2024 phishing/spoofing complaints,193407,complaints,FBI IC3 2024 Annual Report (ic3.gov),Verified via ic3.gov,Top complaint category by volume in 2024
+Piracy & Gaming Threats,Attempted attacks disguised as games/cracks/mods,>19000000,attempts/yr,Kaspersky (Apr 1 2024 - Mar 31 2025),Verified via kaspersky.com,GTA/Minecraft/Roblox/CoD lures
+Piracy & Gaming Threats,Content-theft site malware exposure (Digital Bait),~30-33,percent_of_sites,Digital Citizens Alliance / RiskIQ (late 2015),Verified via DCA/CBS/HelpNet,28x more likely than mainstream; follow-up Dangerous Partners (Jul 2016)
 Piracy & Gaming Threats,Kaspersky new malicious files detected daily,~500000,files/day,Kaspersky annual security bulletin,Verify exact edition year,Password stealers +59% YoY; spyware +51% YoY
 Threat Volume (Vendor),Microsoft daily new malware file blocks,~4700000,files/day,Microsoft Digital Defense Report,Verify exact edition year,Cracked software & pirated games cited as infostealer vector
